@@ -1,0 +1,39 @@
+name: Daily AI Case Law Discovery & Verification Sync
+
+on:
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-caselaw:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Run discovery, URL verification, and static feed build
+        env:
+          COURTLISTENER_API_TOKEN: ${{ secrets.COURTLISTENER_API_TOKEN }}
+        run: |
+          npm run sync
+
+      - name: Commit updated feeds if changed
+        run: |
+          git config user.name "sovdash-caselaw-bot"
+          git config user.email "bot@sovdash.com"
+          git add data/ dist/
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore(caselaw): daily automated discovery & source verification sync"
+            git push
+          fi

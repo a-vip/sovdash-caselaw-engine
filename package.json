@@ -1,0 +1,17 @@
+{
+  "name": "sovdash-caselaw-engine",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "Automated discovery, HTTP verification, and static GeoJSON/JSON/BibTeX publishing engine for global AI precedent case law powering app.sovdash.com.",
+  "scripts": {
+    "discover": "node scripts/discover_cases.mjs",
+    "verify": "node scripts/verify_sources.mjs",
+    "build": "node scripts/build_feed.mjs",
+    "sync": "npm run discover && npm run verify && npm run build"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT"
+}

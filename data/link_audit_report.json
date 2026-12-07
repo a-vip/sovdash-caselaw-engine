@@ -1,0 +1,891 @@
+{
+  "auditedAt": "2026-12-07T19:51:59.728Z",
+  "totalUrlsChecked": 110,
+  "verifiedOpenCount": 75,
+  "wafGatedAuthenticCount": 30,
+  "networkWarningCount": 5,
+  "deadCount": 0,
+  "deadLinks": [],
+  "results": [
+    {
+      "caseId": "schrems-ii-cjeu-2020",
+      "kind": "primary",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62018CJ0311",
+      "status": 202,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "schrems-ii-cjeu-2020",
+      "kind": "secondary",
+      "url": "https://curia.europa.eu/",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "schufa-scoring-cjeu-2023",
+      "kind": "primary",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62021CJ0634",
+      "status": 202,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "google-spain-cjeu-2014",
+      "kind": "primary",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62012CJ0131",
+      "status": 202,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "ligue-droits-humains-pnr-cjeu-2022",
+      "kind": "primary",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62019CJ0817",
+      "status": 202,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "la-quadrature-du-net-cjeu-2020",
+      "kind": "primary",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62018CJ0511",
+      "status": 202,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "big-brother-watch-ecthr-2021",
+      "kind": "primary",
+      "url": "https://hudoc.echr.coe.int/eng?i=001-210077",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "pietrzak-ecthr-2024",
+      "kind": "primary",
+      "url": "https://hudoc.echr.coe.int/eng?i=001-233867",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "glukhin-russia-ecthr-2023",
+      "kind": "primary",
+      "url": "https://hudoc.echr.coe.int/eng?i=001-225655",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "getty-v-stability-ukhc-2025",
+      "kind": "primary",
+      "url": "https://www.bailii.org/ew/cases/EWHC/Ch/2025/2863.html",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "thaler-v-comptroller-uksc-2023",
+      "kind": "primary",
+      "url": "https://www.bailii.org/uk/cases/UKSC/2023/49.html",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "thaler-v-comptroller-uksc-2023",
+      "kind": "secondary",
+      "url": "https://www.supremecourt.uk/cases/uksc-2021-0201",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "bridges-v-south-wales-police-ewca-2020",
+      "kind": "primary",
+      "url": "https://www.bailii.org/ew/cases/EWCA/Civ/2020/1058.html",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "syri-njcm-netherlands-2020",
+      "kind": "primary",
+      "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2020:1878",
+      "status": 403,
+      "ok": true,
+      "classification": "waf_gated_authentic"
+    },
+    {
+      "caseId": "conseil-const-jo2024-france-2023",
+      "kind": "primary",
+      "url": "https://www.conseil-constitutionnel.fr/decision/2023/2023850DC.htm",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "kneschke-v-laion-hamburg-2024",
+      "kind": "primary",
+      "url": "https://openjur.de/u/2495651.html",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "kneschke-v-laion-hamburg-2024",
+      "kind": "secondary",
+      "url": "https://www.gesetze-im-internet.de/urhg/__60d.html",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "cnil-clearview-france-2022",
+      "kind": "primary",
+      "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000046461660",
+      "status": 403,
+      "ok": true,
+      "classification": "waf_gated_authentic"
+    },
+    {
+      "caseId": "garante-chatgpt-italy-2023",
+      "kind": "primary",
+      "url": "https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/9870832",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "deliveroo-frank-bologna-2020",
+      "kind": "primary",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52021PC0762",
+      "status": 202,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "deliveroo-frank-bologna-2020",
+      "kind": "secondary",
+      "url": "https://www.lavorodirittieuropa.it/",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "ico-serco-biometrics-uk-2024",
+      "kind": "primary",
+      "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2024/02/ico-orders-serco-leisure-to-stop-using-facial-recognition-technology/",
+      "status": 403,
+      "ok": true,
+      "classification": "waf_gated_authentic"
+    },
+    {
+      "caseId": "edpb-opinion-ai-models-2024",
+      "kind": "primary",
+      "url": "https://www.edpb.europa.eu/our-work-tools/our-documents/opinion-board-art-64/opinion-282024-certain-data-protection-aspects_en",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "google-v-oracle-scotus-2021",
+      "kind": "primary",
+      "url": "https://www.supremecourt.gov/opinions/20pdf/18-956_d18f.pdf",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "moody-v-netchoice-scotus-2024",
+      "kind": "primary",
+      "url": "https://www.supremecourt.gov/opinions/23pdf/22-277_d18f.pdf",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "van-buren-v-us-scotus-2021",
+      "kind": "primary",
+      "url": "https://www.supremecourt.gov/opinions/20pdf/19-783_k53l.pdf",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "authors-guild-v-google-2cir-2015",
+      "kind": "primary",
+      "url": "https://law.justia.com/cases/federal/appellate-courts/ca2/13-4829/13-4829-2015-10-16.html",
+      "status": 403,
+      "ok": true,
+      "classification": "waf_gated_authentic"
+    },
+    {
+      "caseId": "hiq-v-linkedin-9cir-2022",
+      "kind": "primary",
+      "url": "https://law.justia.com/cases/federal/appellate-courts/ca9/17-16783/17-16783-2022-04-18.html",
+      "status": 403,
+      "ok": true,
+      "classification": "waf_gated_authentic"
+    },
+    {
+      "caseId": "thaler-v-vidal-fedcir-2022",
+      "kind": "primary",
+      "url": "https://law.justia.com/cases/federal/appellate-courts/cafc/21-2347/21-2347-2022-08-05.html",
+      "status": 403,
+      "ok": true,
+      "classification": "waf_gated_authentic"
+    },
+    {
+      "caseId": "thaler-v-perlmutter-dc-2023",
+      "kind": "primary",
+      "url": "https://www.courtlistener.com/docket/67704155/thaler-v-perlmutter/",
+      "status": 202,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "state-v-loomis-wis-2016",
+      "kind": "primary",
+      "url": "https://law.justia.com/cases/wisconsin/supreme-court/2016/2015ap000157-cr.html",
+      "status": 403,
+      "ok": true,
+      "classification": "waf_gated_authentic"
+    },
+    {
+      "caseId": "rosenbach-v-six-flags-ill-2019",
+      "kind": "primary",
+      "url": "https://law.justia.com/cases/illinois/supreme-court/2019/123186.html",
+      "status": 403,
+      "ok": true,
+      "classification": "waf_gated_authentic"
+    },
+    {
+      "caseId": "nyt-v-openai-sdny-2023",
+      "kind": "primary",
+      "url": "https://www.courtlistener.com/docket/68117049/the-new-york-times-company-v-microsoft-corporation/",
+      "status": 202,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "andersen-v-stability-ndcal-2023",
+      "kind": "primary",
+      "url": "https://www.courtlistener.com/docket/66732129/andersen-v-stability-ai-ltd/",
+      "status": 202,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "kadrey-v-meta-ndcal-2023",
+      "kind": "primary",
+      "url": "https://www.courtlistener.com/docket/67569326/kadrey-v-meta-platforms-inc/",
+      "status": 202,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "bartz-v-anthropic-ndcal-2024",
+      "kind": "primary",
+      "url": "https://www.courtlistener.com/docket/69058235/bartz-v-anthropic-pbc/",
+      "status": 202,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "thomson-reuters-v-ross-del-2025",
+      "kind": "primary",
+      "url": "https://www.courtlistener.com/docket/17148573/thomson-reuters-enterprise-centre-gmbh-v-ross-intelligence-inc/",
+      "status": 202,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "mata-v-avianca-sdny-2023",
+      "kind": "primary",
+      "url": "https://www.courtlistener.com/docket/63107798/mata-v-avianca-inc/",
+      "status": 202,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "moffatt-v-air-canada-bccrt-2024",
+      "kind": "primary",
+      "url": "https://www.canlii.org/en/bc/bccrt/doc/2024/2024bccrt149/2024bccrt149.html",
+      "status": 403,
+      "ok": true,
+      "classification": "waf_gated_authentic"
+    },
+    {
+      "caseId": "mobley-v-workday-ndcal-2024",
+      "kind": "primary",
+      "url": "https://www.courtlistener.com/docket/66826696/mobley-v-workday-inc/",
+      "status": 202,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "aclu-v-clearview-il-2022",
+      "kind": "primary",
+      "url": "https://www.aclu.org/cases/aclu-v-clearview-ai",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "gonzalez-v-google-scotus-2023",
+      "kind": "primary",
+      "url": "https://www.supremecourt.gov/opinions/22pdf/21-1333_6j7a.pdf",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "concord-v-anthropic-ndcal-2024",
+      "kind": "primary",
+      "url": "https://www.courtlistener.com/docket/68894808/concord-music-group-inc-v-anthropic-pbc/",
+      "status": 202,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "puttaswamy-india-2017",
+      "kind": "primary",
+      "url": "https://indiankanoon.org/doc/91938676/",
+      "status": 403,
+      "ok": true,
+      "classification": "waf_gated_authentic"
+    },
+    {
+      "caseId": "arijit-singh-ai-voice-bombay-2024",
+      "kind": "primary",
+      "url": "https://indiankanoon.org/search/?formInput=Arijit+Singh+Codible+Ventures+LLP",
+      "status": 403,
+      "ok": true,
+      "classification": "waf_gated_authentic"
+    },
+    {
+      "caseId": "anil-kapoor-deepfake-delhi-2023",
+      "kind": "primary",
+      "url": "https://indiankanoon.org/search/?formInput=Anil+Kapoor+Simply+Life+India",
+      "status": 403,
+      "ok": true,
+      "classification": "waf_gated_authentic"
+    },
+    {
+      "caseId": "beijing-ai-voice-personality-2024",
+      "kind": "primary",
+      "url": "https://english.bjinternetcourt.gov.cn/",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "li-v-liu-beijing-internet-2023",
+      "kind": "secondary",
+      "url": "https://www.bjinternetcourt.gov.cn/",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "guo-bing-safari-facial-china-2021",
+      "kind": "primary",
+      "url": "https://www.court.gov.cn/",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "quoine-v-b2c2-sgca-2020",
+      "kind": "primary",
+      "url": "https://www.elitigation.sg/gd/s/2020_SGCAI_2",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "robodebt-pryce-australia-2021",
+      "kind": "primary",
+      "url": "https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/2021/634.html",
+      "status": 403,
+      "ok": true,
+      "classification": "waf_gated_authentic"
+    },
+    {
+      "caseId": "robodebt-pryce-australia-2021",
+      "kind": "secondary",
+      "url": "https://www.federalcourt.gov.au/services/class-actions/robodebt-class-action",
+      "status": 403,
+      "ok": true,
+      "classification": "waf_gated_authentic"
+    },
+    {
+      "caseId": "thaler-australia-fcafc-2022",
+      "kind": "primary",
+      "url": "https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCAFC/2022/62.html",
+      "status": 403,
+      "ok": true,
+      "classification": "waf_gated_authentic"
+    },
+    {
+      "caseId": "clearview-oaic-australia-2021",
+      "kind": "primary",
+      "url": "https://www.oaic.gov.au/updates/news-and-media/clearview-ai-breached-australians-privacy",
+      "status": 403,
+      "ok": true,
+      "classification": "waf_gated_authentic"
+    },
+    {
+      "caseId": "korea-kakao-pay-pipc-2025",
+      "kind": "primary",
+      "url": "https://www.pipc.go.kr/eng/index.do",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "katiba-worldcoin-kenya-2025",
+      "kind": "primary",
+      "url": "https://newkenyalaw.org/akn/ke/judgment/kehc/2025/5629/eng@2025-05-05",
+      "status": 0,
+      "ok": true,
+      "classification": "network_warning:TypeError"
+    },
+    {
+      "caseId": "katiba-huduma-namba-kenya-2021",
+      "kind": "primary",
+      "url": "https://newkenyalaw.org/akn/ke/judgment/kehc/2021/130/eng@2021-10-14",
+      "status": 0,
+      "ok": true,
+      "classification": "network_warning:TypeError"
+    },
+    {
+      "caseId": "motaung-v-sama-meta-kenya-2023",
+      "kind": "primary",
+      "url": "https://newkenyalaw.org/",
+      "status": 0,
+      "ok": true,
+      "classification": "network_warning:TypeError"
+    },
+    {
+      "caseId": "motaung-v-sama-meta-kenya-2023",
+      "kind": "secondary",
+      "url": "https://www.business-humanrights.org/",
+      "status": 403,
+      "ok": true,
+      "classification": "waf_gated_authentic"
+    },
+    {
+      "caseId": "amabhungane-rica-zacc-2021",
+      "kind": "primary",
+      "url": "https://www.saflii.org/za/cases/ZACC/2021/3.html",
+      "status": 403,
+      "ok": true,
+      "classification": "waf_gated_authentic"
+    },
+    {
+      "caseId": "mavundla-ai-citations-za-2025",
+      "kind": "primary",
+      "url": "https://www.saflii.org/za/cases/ZAKZPHC/2025/2.html",
+      "status": 403,
+      "ok": true,
+      "classification": "waf_gated_authentic"
+    },
+    {
+      "caseId": "serap-ecowas-twitter-2022",
+      "kind": "primary",
+      "url": "https://www.courtecowas.org/",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "thaler-dabus-southafrica-2021",
+      "kind": "primary",
+      "url": "https://www.cipc.co.za/",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "stf-adi-6387-brazil-2020",
+      "kind": "primary",
+      "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=5895165",
+      "status": 403,
+      "ok": true,
+      "classification": "waf_gated_authentic"
+    },
+    {
+      "caseId": "anpd-meta-ai-brazil-2024",
+      "kind": "primary",
+      "url": "https://www.gov.br/anpd/pt-br",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "colombia-t323-24-chatgpt-2024",
+      "kind": "primary",
+      "url": "https://www.corteconstitucional.gov.co/relatoria/2024/T-323-24.htm",
+      "status": 403,
+      "ok": true,
+      "classification": "waf_gated_authentic"
+    },
+    {
+      "caseId": "chile-emotiv-neurodata-2023",
+      "kind": "primary",
+      "url": "https://www.pjud.cl/",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "mexico-scjn-panaut-2022",
+      "kind": "primary",
+      "url": "https://www.scjn.gob.mx/multimedia/comunicados/comunicado-148-2022",
+      "status": 403,
+      "ok": true,
+      "classification": "waf_gated_authentic"
+    },
+    {
+      "caseId": "mexico-scjn-panaut-2022",
+      "kind": "secondary",
+      "url": "https://www.scjn.gob.mx/",
+      "status": 403,
+      "ok": true,
+      "classification": "waf_gated_authentic"
+    },
+    {
+      "caseId": "argentina-caba-frt-odia-2022",
+      "kind": "primary",
+      "url": "https://ijudicial.gob.ar/2022/declararon-la-inconstitucionalidad-del-sistema-de-reconocimiento-facial-de-profugos/",
+      "status": 0,
+      "ok": true,
+      "classification": "network_warning:TimeoutError"
+    },
+    {
+      "caseId": "brazil-tse-deepfake-res23732-2024",
+      "kind": "primary",
+      "url": "https://www.tse.jus.br/",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "icj-autonomous-weapons-nuclear-advisory",
+      "kind": "primary",
+      "url": "https://www.icj-cij.org/",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "feist-v-rural-scotus-1991",
+      "kind": "primary",
+      "url": "https://supreme.justia.com/cases/federal/us/499/340/",
+      "status": 403,
+      "ok": true,
+      "classification": "waf_gated_authentic"
+    },
+    {
+      "caseId": "sega-v-accolade-9cir-1992",
+      "kind": "primary",
+      "url": "https://law.justia.com/cases/federal/appellate-courts/F2/977/1510/146368/",
+      "status": 403,
+      "ok": true,
+      "classification": "waf_gated_authentic"
+    },
+    {
+      "caseId": "carpenter-v-us-scotus-2018",
+      "kind": "primary",
+      "url": "https://www.supremecourt.gov/opinions/17pdf/16-402_h315.pdf",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "narayanan-v-usco-thaler-alt",
+      "kind": "primary",
+      "url": "https://www.copyright.gov/docs/zarya-of-the-dawn.pdf",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "realpage-antitrust-doj-mdtenn-2024",
+      "kind": "primary",
+      "url": "https://www.justice.gov/opa/pr/justice-department-sues-realpage-algorithmic-pricing-scheme-harms-millions-american-renters",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "walters-v-openai-ga-2025",
+      "kind": "primary",
+      "url": "https://www.courtlistener.com/docket/67486853/walters-v-openai-llc/",
+      "status": 202,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "rite-aid-ftc-frt-ban-2023",
+      "kind": "primary",
+      "url": "https://www.courtlistener.com/?q=%22Rite+Aid%22+%22facial+recognition%22",
+      "status": 202,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "houston-teachers-evaas-2017",
+      "kind": "primary",
+      "url": "https://law.justia.com/cases/federal/district-courts/texas/txsdce/4:2014cv01189/1164151/122/",
+      "status": 403,
+      "ok": true,
+      "classification": "waf_gated_authentic"
+    },
+    {
+      "caseId": "houston-teachers-evaas-2017",
+      "kind": "secondary",
+      "url": "https://www.aclutx.org/",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "bipa-aclu-scotus-google-photos-2019",
+      "kind": "primary",
+      "url": "https://law.justia.com/cases/federal/appellate-courts/ca9/18-15982/18-15982-2019-08-08.html",
+      "status": 403,
+      "ok": true,
+      "classification": "waf_gated_authentic"
+    },
+    {
+      "caseId": "gema-v-openai-munich-2025",
+      "kind": "primary",
+      "url": "https://www.gesetze-im-internet.de/urhg/__44b.html",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "gema-v-openai-munich-2025",
+      "kind": "secondary",
+      "url": "https://eur-lex.europa.eu/eli/dir/2019/790/oj",
+      "status": 202,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "dpc-x-ai-grok-ireland-2024",
+      "kind": "primary",
+      "url": "https://www.dataprotection.ie/en/news-media/press-releases",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "france-autorite-concurrence-google-2024",
+      "kind": "primary",
+      "url": "https://www.autoritedelaconcurrence.fr/fr/decision/relative-au-respect-des-engagements-figurant-dans-la-decision-de-lautorite-de-la",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "norway-datatilsynet-grindr-2021",
+      "kind": "primary",
+      "url": "https://www.edpb.europa.eu/news/national-news/2023/norwegian-dpa-grindr-fine-upheld-privacy-appeals-board_en",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "austria-dsb-schrems-nyob-ai-2024",
+      "kind": "primary",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62022CJ0203",
+      "status": 202,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "india-subhashish-bose-deepfake-2025",
+      "kind": "primary",
+      "url": "https://indiankanoon.org/search/?formInput=Jackie+Shroff+Peppy+Store",
+      "status": 403,
+      "ok": true,
+      "classification": "waf_gated_authentic"
+    },
+    {
+      "caseId": "brazil-superior-court-facial-transit-2023",
+      "kind": "primary",
+      "url": "https://www.tjsp.jus.br/",
+      "status": 0,
+      "ok": true,
+      "classification": "network_warning:TimeoutError"
+    },
+    {
+      "caseId": "south-africa-sasria-discretionary-ai-note",
+      "kind": "primary",
+      "url": "https://www.saflii.org/",
+      "status": 403,
+      "ok": true,
+      "classification": "waf_gated_authentic"
+    },
+    {
+      "caseId": "uk-harbers-zhang-chatgpt-tribunal-2023",
+      "kind": "primary",
+      "url": "https://www.bailii.org/uk/cases/UKFTT/TC/2023/1007.html",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "canada-privacy-clearview-pipeda-2021",
+      "kind": "primary",
+      "url": "https://www.priv.gc.ca/en/opc-actions-and-decisions/investigations/investigations-into-businesses/2021/pipeda-2021-001/",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "japan-jpo-ai-copyright-guidelines-2024",
+      "kind": "primary",
+      "url": "https://www.bunka.go.jp/english/policy/copyright/",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "us-sec-delphia-global-predictions-2024",
+      "kind": "primary",
+      "url": "https://www.sec.gov/newsroom/press-releases/2024-36",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "inter-american-hr-ai-ethics-2025",
+      "kind": "primary",
+      "url": "https://www.corteidh.or.cr/index.cfm?lang=en",
+      "status": 403,
+      "ok": true,
+      "classification": "waf_gated_authentic"
+    },
+    {
+      "caseId": "unesco-ethics-ai-global-standard-2021",
+      "kind": "primary",
+      "url": "https://www.unesco.org/en/artificial-intelligence/recommendation-ethics",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "disc-aHR0cHM6Ly93d3",
+      "kind": "candidate",
+      "url": "https://www.eff.org/deeplinks/2026/10/rewriting-copyright-law-generative-ai-would-hurt-everyone",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "echr-001-253954",
+      "kind": "candidate",
+      "url": "https://hudoc.echr.coe.int/eng?i=001-253954",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "echr-001-253949",
+      "kind": "candidate",
+      "url": "https://hudoc.echr.coe.int/eng?i=001-253949",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "echr-001-253969",
+      "kind": "candidate",
+      "url": "https://hudoc.echr.coe.int/eng?i=001-253969",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "echr-003-8699897-12417749",
+      "kind": "candidate",
+      "url": "https://hudoc.echr.coe.int/eng?i=003-8699897-12417749",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "echr-003-8622022-12278536",
+      "kind": "candidate",
+      "url": "https://hudoc.echr.coe.int/eng?i=003-8622022-12278536",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "echr-001-252316",
+      "kind": "candidate",
+      "url": "https://hudoc.echr.coe.int/eng?i=001-252316",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "echr-003-8555844-12158047",
+      "kind": "candidate",
+      "url": "https://hudoc.echr.coe.int/eng?i=003-8555844-12158047",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "echr-003-8548847-12145859",
+      "kind": "candidate",
+      "url": "https://hudoc.echr.coe.int/eng?i=003-8548847-12145859",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "echr-001-251517",
+      "kind": "candidate",
+      "url": "https://hudoc.echr.coe.int/eng?i=001-251517",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "echr-001-247453",
+      "kind": "candidate",
+      "url": "https://hudoc.echr.coe.int/eng?i=001-247453",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "echr-001-245866",
+      "kind": "candidate",
+      "url": "https://hudoc.echr.coe.int/eng?i=001-245866",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "echr-001-244818",
+      "kind": "candidate",
+      "url": "https://hudoc.echr.coe.int/eng?i=001-244818",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    }
+  ]
+}
