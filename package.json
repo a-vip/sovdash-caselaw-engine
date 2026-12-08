@@ -7,7 +7,7 @@
   "scripts": {
     "discover": "node scripts/discover_cases.mjs",
     "verify": "node scripts/verify_sources.mjs",
-    "build": "node scripts/build_feed.mjs",
+    "build": "node scripts/build_feed.mjs && node scripts/export_lex_machina_pack.mjs",
     "sync": "npm run discover && npm run verify && npm run build"
   },
   "engines": {
