@@ -204,6 +204,16 @@ async function main() {
         )
     },
     {
+      name: 'Columbia Global Freedom of Expression',
+      fn: async () =>
+        parseRssItems(
+          await fetchText('https://globalfreedomofexpression.columbia.edu/feed/'),
+          'Columbia Global Freedom of Expression Case Law',
+          'International / Multilateral',
+          'Constitutional & Public AI'
+        )
+    },
+    {
       name: 'CourtListener Authenticated API',
       fn: fetchCourtListenerIfAuthed
     }

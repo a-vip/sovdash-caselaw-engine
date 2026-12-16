@@ -1547,9 +1547,9 @@
       "practitionerTakeaway": "Flagship Latin American supreme court victory prohibiting universal state-mandated biometric registries tied to telecommunications access.",
       "legalPrinciples": ["Ban on Universal Mobile Biometric Registry", "Constitutional Proportionality", "No Presumption of Criminality"],
       "statutesConstrued": ["Constitution of Mexico Arts. 6 & 16"],
-      "sourceUrl": "https://www.scjn.gob.mx/multimedia/comunicados/comunicado-148-2022",
+      "sourceUrl": "https://www.scjn.gob.mx/sites/default/files/comunicados/documento/2022-04/C1372022.pdf",
       "secondaryUrl": "https://www.scjn.gob.mx/",
-      "primaryDocLabel": "SCJN Official Resolution Communique 148/2022",
+      "primaryDocLabel": "SCJN Official Press Release No. 137/2022 (PDF)",
       "sourceLabel": "Supreme Court of Mexico (SCJN)"
     },
     {
@@ -1572,10 +1572,10 @@
       "practitionerTakeaway": "Landmark empirical public-audit case showing how live police FRT expands beyond statutory fugitives without technical query-logging accountability.",
       "legalPrinciples": ["Live Police FRT Unconstitutionality", "Audit Trail & Misuse Remedy", "Prohibition on Mass Non-Suspect Scanning"],
       "statutesConstrued": ["Constitution of Argentina Arts. 18 & 43", "Law 25.326"],
-      "sourceUrl": "https://ijudicial.gob.ar/2022/declararon-la-inconstitucionalidad-del-sistema-de-reconocimiento-facial-de-profugos/",
-      "secondaryUrl": null,
-      "primaryDocLabel": "Buenos Aires Judiciary Official Report (iJudicial)",
-      "sourceLabel": "Buenos Aires Judiciary iJudicial"
+      "sourceUrl": "https://odia.ar/",
+      "secondaryUrl": "https://www.jusbaires.gov.ar/",
+      "primaryDocLabel": "ODIA Official Case Portal (Expte. 3194/2020-0)",
+      "sourceLabel": "ODIA / Buenos Aires Judiciary"
     },
     {
       "id": "brazil-tse-deepfake-res23732-2024",

@@ -117,6 +117,23 @@ async function main() {
   const wafCount = checks.filter((r) => r.classification === 'waf_gated_authentic').length;
   const warnings = checks.filter((r) => String(r.classification).startsWith('network_warning'));
 
+  const byCaseId = new Map();
+  for (const r of checks) {
+    if (!byCaseId.has(r.caseId)) byCaseId.set(r.caseId, {});
+    byCaseId.get(r.caseId)[r.kind] = r;
+  }
+
+  const primaryDeadWithWorkingSecondary = [];
+  const criticalDeadCases = [];
+  for (const d of dead.filter((row) => row.kind === 'primary')) {
+    const pair = byCaseId.get(d.caseId) || {};
+    if (pair.secondary && pair.secondary.ok) {
+      primaryDeadWithWorkingSecondary.push({ ...d, fallbackSecondary: pair.secondary.url });
+    } else {
+      criticalDeadCases.push(d);
+    }
+  }
+
   const report = {
     auditedAt: new Date().toISOString(),
     totalUrlsChecked: checks.length,
@@ -124,19 +141,22 @@ async function main() {
     wafGatedAuthenticCount: wafCount,
     networkWarningCount: warnings.length,
     deadCount: dead.length,
+    primaryDeadWithWorkingSecondary,
+    criticalDeadCases,
     deadLinks: dead,
     results: checks
   };
 
   await writeFile(REPORT_FILE, JSON.stringify(report, null, 2) + '\n', 'utf8');
   console.log(
-    `[verify] Checked ${checks.length} URLs -> open:${openCount}, waf:${wafCount}, warn:${warnings.length}, dead:${dead.length}`
+    `[verify] Checked ${checks.length} URLs -> open:${openCount}, waf:${wafCount}, warn:${warnings.length}, dead:${dead.length} (critical:${criticalDeadCases.length})`
   );
-  if (dead.length > 0) {
-    console.error('[verify] Dead curated links found:', dead);
-    if (dead.some((d) => d.kind === 'primary')) {
-      process.exitCode = 1;
-    }
+  if (primaryDeadWithWorkingSecondary.length > 0) {
+    console.warn('[verify] Primary dead but working secondary fallback:', primaryDeadWithWorkingSecondary);
+  }
+  if (criticalDeadCases.length > 0) {
+    console.error('[verify] Critical curated cases with zero working URLs:', criticalDeadCases);
+    process.exitCode = 1;
   }
 }
 

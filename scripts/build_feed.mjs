@@ -55,7 +55,25 @@ async function main() {
     } catch {}
   }
 
-  const enrichedCases = curatedCases.map((c) => {
+const PROMOTABLE_COURT_HOSTS = new Map([
+  ['hudoc.echr.coe.int', { jurisdiction: 'Council of Europe', region: 'Europe & UK', lat: 48.5971, lon: 7.7720, courtTier: 'International / Supranational', globalSouth: false }],
+  ['judiciary.uk', { jurisdiction: 'United Kingdom', region: 'Europe & UK', lat: 51.5136, lon: -0.1136, courtTier: 'High Court / Appellate', globalSouth: false }],
+  ['eur-lex.europa.eu', { jurisdiction: 'European Union', region: 'Europe & UK', lat: 49.6213, lon: 6.1424, courtTier: 'International / Supranational', globalSouth: false }],
+  ['courtlistener.com', { jurisdiction: 'United States', region: 'North America', lat: 38.8906, lon: -77.0044, courtTier: 'High Court / Appellate', globalSouth: false }],
+  ['globalfreedomofexpression.columbia.edu', { jurisdiction: 'International', region: 'International / Multilateral', lat: 40.8075, lon: -73.9626, courtTier: 'Apex / Constitutional', globalSouth: true }]
+]);
+
+function matchPromotableHost(urlStr = '') {
+  try {
+    const host = new URL(urlStr).hostname.toLowerCase().replace(/^www\./, '');
+    for (const [k, meta] of PROMOTABLE_COURT_HOSTS.entries()) {
+      if (host === k || host.endsWith(`.${k}`)) return meta;
+    }
+  } catch {}
+  return null;
+}
+
+  const enrichedCurated = curatedCases.map((c) => {
     const audit = auditByUrl.get(c.sourceUrl);
     return {
       ...c,
@@ -63,6 +81,53 @@ async function main() {
       lastVerifiedAt: new Date().toISOString().slice(0, 10)
     };
   });
+
+  const existingUrls = new Set(enrichedCurated.map((c) => c.sourceUrl).filter(Boolean));
+  const existingTitles = new Set(enrichedCurated.map((c) => String(c.caseName || '').toLowerCase().slice(0, 42)));
+  const promoted = [];
+
+  for (const cand of candidates) {
+    if (!cand?.url || existingUrls.has(cand.url)) continue;
+    const tKey = String(cand.title || '').toLowerCase().slice(0, 42);
+    if (tKey && existingTitles.has(tKey)) continue;
+    const audit = auditByUrl.get(cand.url);
+    if (!audit || !audit.ok) continue;
+    const meta = matchPromotableHost(cand.url);
+    if (!meta) continue;
+    existingUrls.add(cand.url);
+    if (tKey) existingTitles.add(tKey);
+    promoted.push({
+      id: `auto-${cand.id || promoted.length}`,
+      caseName: cand.title,
+      court: cand.source || meta.jurisdiction,
+      courtTier: meta.courtTier,
+      authorityScore: 86,
+      jurisdiction: meta.jurisdiction,
+      region: cand.region || meta.region,
+      globalSouth: Boolean(meta.globalSouth),
+      lat: meta.lat,
+      lon: meta.lon,
+      decisionDate: String(cand.publishedAt || new Date().toISOString()).slice(0, 10),
+      domain: cand.domainHint || 'Constitutional & Public AI',
+      status: 'Verified Discovery',
+      citation: cand.id || 'Live Docket Discovery',
+      bluebookCitation: `${cand.title} (${cand.source || meta.jurisdiction}, ${String(cand.publishedAt || '').slice(0, 10)}).`,
+      holding: cand.summary || cand.title,
+      practitionerTakeaway: `Auto-discovered via ${cand.source || 'verified judicial monitor'} and HTTP-verified by SovDash Case Law Engine.`,
+      legalPrinciples: cand.matchedKeywords || ['Artificial Intelligence'],
+      statutesConstrued: [],
+      sourceUrl: cand.url,
+      secondaryUrl: null,
+      primaryDocLabel: cand.source || 'Verified Judicial Source',
+      sourceLabel: cand.source || 'Verified Judicial Source',
+      autoDiscovered: true,
+      verificationStatus: audit.classification,
+      lastVerifiedAt: new Date().toISOString().slice(0, 10)
+    });
+    if (promoted.length >= 25) break;
+  }
+
+  const enrichedCases = [...enrichedCurated, ...promoted];
 
   const payload = {
     version: '2.0.0',

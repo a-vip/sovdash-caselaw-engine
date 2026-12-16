@@ -1,10 +1,12 @@
 {
-  "auditedAt": "2026-12-07T19:51:59.728Z",
-  "totalUrlsChecked": 110,
-  "verifiedOpenCount": 75,
-  "wafGatedAuthenticCount": 30,
-  "networkWarningCount": 5,
+  "auditedAt": "2026-12-16T08:59:06.120Z",
+  "totalUrlsChecked": 111,
+  "verifiedOpenCount": 74,
+  "wafGatedAuthenticCount": 31,
+  "networkWarningCount": 6,
   "deadCount": 0,
+  "primaryDeadWithWorkingSecondary": [],
+  "criticalDeadCases": [],
   "deadLinks": [],
   "results": [
     {
@@ -243,7 +245,7 @@
       "caseId": "thaler-v-perlmutter-dc-2023",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/67704155/thaler-v-perlmutter/",
-      "status": 202,
+      "status": 200,
       "ok": true,
       "classification": "verified_open"
     },
@@ -267,7 +269,7 @@
       "caseId": "nyt-v-openai-sdny-2023",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/68117049/the-new-york-times-company-v-microsoft-corporation/",
-      "status": 202,
+      "status": 200,
       "ok": true,
       "classification": "verified_open"
     },
@@ -275,7 +277,7 @@
       "caseId": "andersen-v-stability-ndcal-2023",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/66732129/andersen-v-stability-ai-ltd/",
-      "status": 202,
+      "status": 200,
       "ok": true,
       "classification": "verified_open"
     },
@@ -283,7 +285,7 @@
       "caseId": "kadrey-v-meta-ndcal-2023",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/67569326/kadrey-v-meta-platforms-inc/",
-      "status": 202,
+      "status": 200,
       "ok": true,
       "classification": "verified_open"
     },
@@ -291,7 +293,7 @@
       "caseId": "bartz-v-anthropic-ndcal-2024",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/69058235/bartz-v-anthropic-pbc/",
-      "status": 202,
+      "status": 200,
       "ok": true,
       "classification": "verified_open"
     },
@@ -299,7 +301,7 @@
       "caseId": "thomson-reuters-v-ross-del-2025",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/17148573/thomson-reuters-enterprise-centre-gmbh-v-ross-intelligence-inc/",
-      "status": 202,
+      "status": 200,
       "ok": true,
       "classification": "verified_open"
     },
@@ -307,7 +309,7 @@
       "caseId": "mata-v-avianca-sdny-2023",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/63107798/mata-v-avianca-inc/",
-      "status": 202,
+      "status": 200,
       "ok": true,
       "classification": "verified_open"
     },
@@ -323,7 +325,7 @@
       "caseId": "mobley-v-workday-ndcal-2024",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/66826696/mobley-v-workday-inc/",
-      "status": 202,
+      "status": 200,
       "ok": true,
       "classification": "verified_open"
     },
@@ -347,7 +349,7 @@
       "caseId": "concord-v-anthropic-ndcal-2024",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/68894808/concord-music-group-inc-v-anthropic-pbc/",
-      "status": 202,
+      "status": 200,
       "ok": true,
       "classification": "verified_open"
     },
@@ -546,7 +548,7 @@
     {
       "caseId": "mexico-scjn-panaut-2022",
       "kind": "primary",
-      "url": "https://www.scjn.gob.mx/multimedia/comunicados/comunicado-148-2022",
+      "url": "https://www.scjn.gob.mx/sites/default/files/comunicados/documento/2022-04/C1372022.pdf",
       "status": 403,
       "ok": true,
       "classification": "waf_gated_authentic"
@@ -562,7 +564,15 @@
     {
       "caseId": "argentina-caba-frt-odia-2022",
       "kind": "primary",
-      "url": "https://ijudicial.gob.ar/2022/declararon-la-inconstitucionalidad-del-sistema-de-reconocimiento-facial-de-profugos/",
+      "url": "https://odia.ar/",
+      "status": 200,
+      "ok": true,
+      "classification": "verified_open"
+    },
+    {
+      "caseId": "argentina-caba-frt-odia-2022",
+      "kind": "secondary",
+      "url": "https://www.jusbaires.gov.ar/",
       "status": 0,
       "ok": true,
       "classification": "network_warning:TimeoutError"
@@ -619,15 +629,15 @@
       "caseId": "realpage-antitrust-doj-mdtenn-2024",
       "kind": "primary",
       "url": "https://www.justice.gov/opa/pr/justice-department-sues-realpage-algorithmic-pricing-scheme-harms-millions-american-renters",
-      "status": 200,
+      "status": 403,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "waf_gated_authentic"
     },
     {
       "caseId": "walters-v-openai-ga-2025",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/67486853/walters-v-openai-llc/",
-      "status": 202,
+      "status": 200,
       "ok": true,
       "classification": "verified_open"
     },
@@ -635,7 +645,7 @@
       "caseId": "rite-aid-ftc-frt-ban-2023",
       "kind": "primary",
       "url": "https://www.courtlistener.com/?q=%22Rite+Aid%22+%22facial+recognition%22",
-      "status": 202,
+      "status": 200,
       "ok": true,
       "classification": "verified_open"
     },
@@ -779,9 +789,9 @@
       "caseId": "unesco-ethics-ai-global-standard-2021",
       "kind": "primary",
       "url": "https://www.unesco.org/en/artificial-intelligence/recommendation-ethics",
-      "status": 200,
+      "status": 0,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "network_warning:TypeError"
     },
     {
       "caseId": "disc-aHR0cHM6Ly93d3",
