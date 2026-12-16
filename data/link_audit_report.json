@@ -1,5 +1,5 @@
 {
-  "auditedAt": "2026-12-16T09:00:17.301Z",
+  "auditedAt": "2026-12-16T15:27:24.913Z",
   "totalUrlsChecked": 111,
   "verifiedOpenCount": 81,
   "wafGatedAuthenticCount": 23,
@@ -162,7 +162,7 @@
       "url": "https://www.gesetze-im-internet.de/urhg/__60d.html",
       "status": 0,
       "ok": true,
-      "classification": "network_warning:TypeError"
+      "classification": "network_warning:TimeoutError"
     },
     {
       "caseId": "cnil-clearview-france-2022",
@@ -320,7 +320,7 @@
       "caseId": "thomson-reuters-v-ross-del-2025",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/17148573/thomson-reuters-enterprise-centre-gmbh-v-ross-intelligence-inc/",
-      "status": 200,
+      "status": 202,
       "ok": true,
       "classification": "verified_open"
     },
