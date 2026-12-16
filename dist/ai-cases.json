@@ -1,7 +1,7 @@
 {
   "version": "2.0.0",
   "engineRepo": "https://github.com/a-vip/sovdash-caselaw-engine",
-  "generatedAt": "2026-12-16T08:59:07.239Z",
+  "generatedAt": "2026-12-16T09:00:17.457Z",
   "count": 102,
   "apexCount": 34,
   "globalSouthCount": 25,
@@ -616,7 +616,7 @@
       "secondaryUrl": null,
       "primaryDocLabel": "ICO Official Enforcement Release",
       "sourceLabel": "UK Information Commissioner's Office",
-      "verificationStatus": "waf_gated_authentic",
+      "verificationStatus": "verified_open",
       "lastVerifiedAt": "2026-12-16"
     },
     {
@@ -1350,7 +1350,7 @@
       "secondaryUrl": null,
       "primaryDocLabel": "9-Judge Constitutional Judgment (Indian Kanoon)",
       "sourceLabel": "Supreme Court of India / Indian Kanoon",
-      "verificationStatus": "waf_gated_authentic",
+      "verificationStatus": "verified_open",
       "lastVerifiedAt": "2026-12-16"
     },
     {
@@ -1384,7 +1384,7 @@
       "secondaryUrl": null,
       "primaryDocLabel": "Bombay High Court Order Record (Indian Kanoon)",
       "sourceLabel": "Bombay High Court / Indian Kanoon",
-      "verificationStatus": "waf_gated_authentic",
+      "verificationStatus": "verified_open",
       "lastVerifiedAt": "2026-12-16"
     },
     {
@@ -1418,7 +1418,7 @@
       "secondaryUrl": null,
       "primaryDocLabel": "Delhi High Court Injunction Record (Indian Kanoon)",
       "sourceLabel": "Delhi High Court / Indian Kanoon",
-      "verificationStatus": "waf_gated_authentic",
+      "verificationStatus": "verified_open",
       "lastVerifiedAt": "2026-12-16"
     },
     {
@@ -1955,7 +1955,7 @@
       "secondaryUrl": null,
       "primaryDocLabel": "STF Official Case Record (Incidente 5895165)",
       "sourceLabel": "Supremo Tribunal Federal Brazil",
-      "verificationStatus": "waf_gated_authentic",
+      "verificationStatus": "verified_open",
       "lastVerifiedAt": "2026-12-16"
     },
     {
@@ -2022,7 +2022,7 @@
       "secondaryUrl": null,
       "primaryDocLabel": "Corte Constitucional Full Opinion (T-323-24)",
       "sourceLabel": "Corte Constitucional de Colombia",
-      "verificationStatus": "waf_gated_authentic",
+      "verificationStatus": "verified_open",
       "lastVerifiedAt": "2026-12-16"
     },
     {
@@ -2089,7 +2089,7 @@
       "secondaryUrl": "https://www.scjn.gob.mx/",
       "primaryDocLabel": "SCJN Official Press Release No. 137/2022 (PDF)",
       "sourceLabel": "Supreme Court of Mexico (SCJN)",
-      "verificationStatus": "waf_gated_authentic",
+      "verificationStatus": "dead_404",
       "lastVerifiedAt": "2026-12-16"
     },
     {
@@ -2157,7 +2157,7 @@
       "secondaryUrl": null,
       "primaryDocLabel": "Superior Electoral Court Official Portal",
       "sourceLabel": "Superior Electoral Court of Brazil (TSE)",
-      "verificationStatus": "verified_open",
+      "verificationStatus": "waf_gated_authentic",
       "lastVerifiedAt": "2026-12-16"
     },
     {
@@ -2358,7 +2358,7 @@
       "secondaryUrl": null,
       "primaryDocLabel": "DOJ Antitrust Complaint & Press Docket",
       "sourceLabel": "U.S. Department of Justice",
-      "verificationStatus": "waf_gated_authentic",
+      "verificationStatus": "verified_open",
       "lastVerifiedAt": "2026-12-16"
     },
     {
@@ -2526,7 +2526,7 @@
       "secondaryUrl": "https://eur-lex.europa.eu/eli/dir/2019/790/oj",
       "primaryDocLabel": "German Statutory § 44b & EU DSM Directive Text",
       "sourceLabel": "German Federal Ministry of Justice / EUR-Lex",
-      "verificationStatus": "verified_open",
+      "verificationStatus": "network_warning:TimeoutError",
       "lastVerifiedAt": "2026-12-16"
     },
     {
@@ -2696,7 +2696,7 @@
       "secondaryUrl": null,
       "primaryDocLabel": "Delhi High Court Record (Indian Kanoon)",
       "sourceLabel": "Delhi High Court / Indian Kanoon",
-      "verificationStatus": "waf_gated_authentic",
+      "verificationStatus": "verified_open",
       "lastVerifiedAt": "2026-12-16"
     },
     {
@@ -2797,7 +2797,7 @@
       "secondaryUrl": null,
       "primaryDocLabel": "São Paulo Court of Justice Official Portal",
       "sourceLabel": "Tribunal de Justiça de São Paulo",
-      "verificationStatus": "network_warning:TimeoutError",
+      "verificationStatus": "verified_open",
       "lastVerifiedAt": "2026-12-16"
     },
     {
@@ -2963,7 +2963,7 @@
       "secondaryUrl": null,
       "primaryDocLabel": "SEC Official Enforcement Order Release",
       "sourceLabel": "U.S. Securities & Exchange Commission",
-      "verificationStatus": "verified_open",
+      "verificationStatus": "waf_gated_authentic",
       "lastVerifiedAt": "2026-12-16"
     },
     {
@@ -3029,7 +3029,7 @@
       "secondaryUrl": null,
       "primaryDocLabel": "UNESCO Official Normative Text Portal",
       "sourceLabel": "UNESCO United Nations",
-      "verificationStatus": "network_warning:TypeError",
+      "verificationStatus": "verified_open",
       "lastVerifiedAt": "2026-12-16"
     },
     {

@@ -1,13 +1,32 @@
 {
-  "auditedAt": "2026-12-16T08:59:06.120Z",
+  "auditedAt": "2026-12-16T09:00:17.301Z",
   "totalUrlsChecked": 111,
-  "verifiedOpenCount": 74,
-  "wafGatedAuthenticCount": 31,
+  "verifiedOpenCount": 81,
+  "wafGatedAuthenticCount": 23,
   "networkWarningCount": 6,
-  "deadCount": 0,
-  "primaryDeadWithWorkingSecondary": [],
+  "deadCount": 1,
+  "primaryDeadWithWorkingSecondary": [
+    {
+      "caseId": "mexico-scjn-panaut-2022",
+      "kind": "primary",
+      "url": "https://www.scjn.gob.mx/sites/default/files/comunicados/documento/2022-04/C1372022.pdf",
+      "status": 404,
+      "ok": false,
+      "classification": "dead_404",
+      "fallbackSecondary": "https://www.scjn.gob.mx/"
+    }
+  ],
   "criticalDeadCases": [],
-  "deadLinks": [],
+  "deadLinks": [
+    {
+      "caseId": "mexico-scjn-panaut-2022",
+      "kind": "primary",
+      "url": "https://www.scjn.gob.mx/sites/default/files/comunicados/documento/2022-04/C1372022.pdf",
+      "status": 404,
+      "ok": false,
+      "classification": "dead_404"
+    }
+  ],
   "results": [
     {
       "caseId": "schrems-ii-cjeu-2020",
@@ -141,9 +160,9 @@
       "caseId": "kneschke-v-laion-hamburg-2024",
       "kind": "secondary",
       "url": "https://www.gesetze-im-internet.de/urhg/__60d.html",
-      "status": 200,
+      "status": 0,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "network_warning:TypeError"
     },
     {
       "caseId": "cnil-clearview-france-2022",
@@ -181,9 +200,9 @@
       "caseId": "ico-serco-biometrics-uk-2024",
       "kind": "primary",
       "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2024/02/ico-orders-serco-leisure-to-stop-using-facial-recognition-technology/",
-      "status": 403,
+      "status": 200,
       "ok": true,
-      "classification": "waf_gated_authentic"
+      "classification": "verified_open"
     },
     {
       "caseId": "edpb-opinion-ai-models-2024",
@@ -325,7 +344,7 @@
       "caseId": "mobley-v-workday-ndcal-2024",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/66826696/mobley-v-workday-inc/",
-      "status": 200,
+      "status": 202,
       "ok": true,
       "classification": "verified_open"
     },
@@ -349,7 +368,7 @@
       "caseId": "concord-v-anthropic-ndcal-2024",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/68894808/concord-music-group-inc-v-anthropic-pbc/",
-      "status": 200,
+      "status": 202,
       "ok": true,
       "classification": "verified_open"
     },
@@ -357,25 +376,25 @@
       "caseId": "puttaswamy-india-2017",
       "kind": "primary",
       "url": "https://indiankanoon.org/doc/91938676/",
-      "status": 403,
+      "status": 200,
       "ok": true,
-      "classification": "waf_gated_authentic"
+      "classification": "verified_open"
     },
     {
       "caseId": "arijit-singh-ai-voice-bombay-2024",
       "kind": "primary",
       "url": "https://indiankanoon.org/search/?formInput=Arijit+Singh+Codible+Ventures+LLP",
-      "status": 403,
+      "status": 200,
       "ok": true,
-      "classification": "waf_gated_authentic"
+      "classification": "verified_open"
     },
     {
       "caseId": "anil-kapoor-deepfake-delhi-2023",
       "kind": "primary",
       "url": "https://indiankanoon.org/search/?formInput=Anil+Kapoor+Simply+Life+India",
-      "status": 403,
+      "status": 200,
       "ok": true,
-      "classification": "waf_gated_authentic"
+      "classification": "verified_open"
     },
     {
       "caseId": "beijing-ai-voice-personality-2024",
@@ -517,9 +536,9 @@
       "caseId": "stf-adi-6387-brazil-2020",
       "kind": "primary",
       "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=5895165",
-      "status": 403,
+      "status": 200,
       "ok": true,
-      "classification": "waf_gated_authentic"
+      "classification": "verified_open"
     },
     {
       "caseId": "anpd-meta-ai-brazil-2024",
@@ -533,9 +552,9 @@
       "caseId": "colombia-t323-24-chatgpt-2024",
       "kind": "primary",
       "url": "https://www.corteconstitucional.gov.co/relatoria/2024/T-323-24.htm",
-      "status": 403,
+      "status": 200,
       "ok": true,
-      "classification": "waf_gated_authentic"
+      "classification": "verified_open"
     },
     {
       "caseId": "chile-emotiv-neurodata-2023",
@@ -549,17 +568,17 @@
       "caseId": "mexico-scjn-panaut-2022",
       "kind": "primary",
       "url": "https://www.scjn.gob.mx/sites/default/files/comunicados/documento/2022-04/C1372022.pdf",
-      "status": 403,
-      "ok": true,
-      "classification": "waf_gated_authentic"
+      "status": 404,
+      "ok": false,
+      "classification": "dead_404"
     },
     {
       "caseId": "mexico-scjn-panaut-2022",
       "kind": "secondary",
       "url": "https://www.scjn.gob.mx/",
-      "status": 403,
+      "status": 200,
       "ok": true,
-      "classification": "waf_gated_authentic"
+      "classification": "verified_open"
     },
     {
       "caseId": "argentina-caba-frt-odia-2022",
@@ -575,15 +594,15 @@
       "url": "https://www.jusbaires.gov.ar/",
       "status": 0,
       "ok": true,
-      "classification": "network_warning:TimeoutError"
+      "classification": "network_warning:TypeError"
     },
     {
       "caseId": "brazil-tse-deepfake-res23732-2024",
       "kind": "primary",
       "url": "https://www.tse.jus.br/",
-      "status": 200,
+      "status": 403,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "waf_gated_authentic"
     },
     {
       "caseId": "icj-autonomous-weapons-nuclear-advisory",
@@ -629,15 +648,15 @@
       "caseId": "realpage-antitrust-doj-mdtenn-2024",
       "kind": "primary",
       "url": "https://www.justice.gov/opa/pr/justice-department-sues-realpage-algorithmic-pricing-scheme-harms-millions-american-renters",
-      "status": 403,
+      "status": 200,
       "ok": true,
-      "classification": "waf_gated_authentic"
+      "classification": "verified_open"
     },
     {
       "caseId": "walters-v-openai-ga-2025",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/67486853/walters-v-openai-llc/",
-      "status": 200,
+      "status": 202,
       "ok": true,
       "classification": "verified_open"
     },
@@ -645,7 +664,7 @@
       "caseId": "rite-aid-ftc-frt-ban-2023",
       "kind": "primary",
       "url": "https://www.courtlistener.com/?q=%22Rite+Aid%22+%22facial+recognition%22",
-      "status": 200,
+      "status": 202,
       "ok": true,
       "classification": "verified_open"
     },
@@ -677,9 +696,9 @@
       "caseId": "gema-v-openai-munich-2025",
       "kind": "primary",
       "url": "https://www.gesetze-im-internet.de/urhg/__44b.html",
-      "status": 200,
+      "status": 0,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "network_warning:TimeoutError"
     },
     {
       "caseId": "gema-v-openai-munich-2025",
@@ -725,17 +744,17 @@
       "caseId": "india-subhashish-bose-deepfake-2025",
       "kind": "primary",
       "url": "https://indiankanoon.org/search/?formInput=Jackie+Shroff+Peppy+Store",
-      "status": 403,
+      "status": 200,
       "ok": true,
-      "classification": "waf_gated_authentic"
+      "classification": "verified_open"
     },
     {
       "caseId": "brazil-superior-court-facial-transit-2023",
       "kind": "primary",
       "url": "https://www.tjsp.jus.br/",
-      "status": 0,
+      "status": 200,
       "ok": true,
-      "classification": "network_warning:TimeoutError"
+      "classification": "verified_open"
     },
     {
       "caseId": "south-africa-sasria-discretionary-ai-note",
@@ -773,9 +792,9 @@
       "caseId": "us-sec-delphia-global-predictions-2024",
       "kind": "primary",
       "url": "https://www.sec.gov/newsroom/press-releases/2024-36",
-      "status": 200,
+      "status": 403,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "waf_gated_authentic"
     },
     {
       "caseId": "inter-american-hr-ai-ethics-2025",
@@ -789,9 +808,9 @@
       "caseId": "unesco-ethics-ai-global-standard-2021",
       "kind": "primary",
       "url": "https://www.unesco.org/en/artificial-intelligence/recommendation-ethics",
-      "status": 0,
+      "status": 200,
       "ok": true,
-      "classification": "network_warning:TypeError"
+      "classification": "verified_open"
     },
     {
       "caseId": "disc-aHR0cHM6Ly93d3",
