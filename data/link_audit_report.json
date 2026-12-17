@@ -1,9 +1,9 @@
 {
-  "auditedAt": "2026-12-16T15:27:24.913Z",
+  "auditedAt": "2026-12-17T11:00:47.064Z",
   "totalUrlsChecked": 111,
-  "verifiedOpenCount": 81,
+  "verifiedOpenCount": 80,
   "wafGatedAuthenticCount": 23,
-  "networkWarningCount": 6,
+  "networkWarningCount": 7,
   "deadCount": 1,
   "primaryDeadWithWorkingSecondary": [
     {
@@ -152,9 +152,9 @@
       "caseId": "kneschke-v-laion-hamburg-2024",
       "kind": "primary",
       "url": "https://openjur.de/u/2495651.html",
-      "status": 200,
+      "status": 0,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "network_warning:TypeError"
     },
     {
       "caseId": "kneschke-v-laion-hamburg-2024",
@@ -288,7 +288,7 @@
       "caseId": "nyt-v-openai-sdny-2023",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/68117049/the-new-york-times-company-v-microsoft-corporation/",
-      "status": 200,
+      "status": 202,
       "ok": true,
       "classification": "verified_open"
     },
@@ -312,7 +312,7 @@
       "caseId": "bartz-v-anthropic-ndcal-2024",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/69058235/bartz-v-anthropic-pbc/",
-      "status": 200,
+      "status": 202,
       "ok": true,
       "classification": "verified_open"
     },
@@ -320,7 +320,7 @@
       "caseId": "thomson-reuters-v-ross-del-2025",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/17148573/thomson-reuters-enterprise-centre-gmbh-v-ross-intelligence-inc/",
-      "status": 202,
+      "status": 200,
       "ok": true,
       "classification": "verified_open"
     },
@@ -344,7 +344,7 @@
       "caseId": "mobley-v-workday-ndcal-2024",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/66826696/mobley-v-workday-inc/",
-      "status": 202,
+      "status": 200,
       "ok": true,
       "classification": "verified_open"
     },
@@ -368,7 +368,7 @@
       "caseId": "concord-v-anthropic-ndcal-2024",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/68894808/concord-music-group-inc-v-anthropic-pbc/",
-      "status": 202,
+      "status": 200,
       "ok": true,
       "classification": "verified_open"
     },
