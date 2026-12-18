@@ -1,9 +1,9 @@
 {
-  "auditedAt": "2026-12-17T11:00:47.064Z",
+  "auditedAt": "2026-12-18T10:38:32.805Z",
   "totalUrlsChecked": 111,
-  "verifiedOpenCount": 80,
-  "wafGatedAuthenticCount": 23,
-  "networkWarningCount": 7,
+  "verifiedOpenCount": 79,
+  "wafGatedAuthenticCount": 25,
+  "networkWarningCount": 6,
   "deadCount": 1,
   "primaryDeadWithWorkingSecondary": [
     {
@@ -152,9 +152,9 @@
       "caseId": "kneschke-v-laion-hamburg-2024",
       "kind": "primary",
       "url": "https://openjur.de/u/2495651.html",
-      "status": 0,
+      "status": 200,
       "ok": true,
-      "classification": "network_warning:TypeError"
+      "classification": "verified_open"
     },
     {
       "caseId": "kneschke-v-laion-hamburg-2024",
@@ -200,9 +200,9 @@
       "caseId": "ico-serco-biometrics-uk-2024",
       "kind": "primary",
       "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2024/02/ico-orders-serco-leisure-to-stop-using-facial-recognition-technology/",
-      "status": 200,
+      "status": 403,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "waf_gated_authentic"
     },
     {
       "caseId": "edpb-opinion-ai-models-2024",
@@ -288,7 +288,7 @@
       "caseId": "nyt-v-openai-sdny-2023",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/68117049/the-new-york-times-company-v-microsoft-corporation/",
-      "status": 202,
+      "status": 200,
       "ok": true,
       "classification": "verified_open"
     },
@@ -312,7 +312,7 @@
       "caseId": "bartz-v-anthropic-ndcal-2024",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/69058235/bartz-v-anthropic-pbc/",
-      "status": 202,
+      "status": 200,
       "ok": true,
       "classification": "verified_open"
     },
@@ -344,7 +344,7 @@
       "caseId": "mobley-v-workday-ndcal-2024",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/66826696/mobley-v-workday-inc/",
-      "status": 200,
+      "status": 202,
       "ok": true,
       "classification": "verified_open"
     },
@@ -368,7 +368,7 @@
       "caseId": "concord-v-anthropic-ndcal-2024",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/68894808/concord-music-group-inc-v-anthropic-pbc/",
-      "status": 200,
+      "status": 202,
       "ok": true,
       "classification": "verified_open"
     },
@@ -808,9 +808,9 @@
       "caseId": "unesco-ethics-ai-global-standard-2021",
       "kind": "primary",
       "url": "https://www.unesco.org/en/artificial-intelligence/recommendation-ethics",
-      "status": 200,
+      "status": 503,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "waf_gated_authentic"
     },
     {
       "caseId": "disc-aHR0cHM6Ly93d3",
