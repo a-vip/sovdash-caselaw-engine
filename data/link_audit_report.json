@@ -1,9 +1,9 @@
 {
-  "auditedAt": "2026-12-18T10:38:32.805Z",
+  "auditedAt": "2026-12-19T10:07:11.936Z",
   "totalUrlsChecked": 111,
   "verifiedOpenCount": 79,
-  "wafGatedAuthenticCount": 25,
-  "networkWarningCount": 6,
+  "wafGatedAuthenticCount": 24,
+  "networkWarningCount": 7,
   "deadCount": 1,
   "primaryDeadWithWorkingSecondary": [
     {
@@ -424,9 +424,9 @@
       "caseId": "quoine-v-b2c2-sgca-2020",
       "kind": "primary",
       "url": "https://www.elitigation.sg/gd/s/2020_SGCAI_2",
-      "status": 200,
+      "status": 0,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "network_warning:TimeoutError"
     },
     {
       "caseId": "robodebt-pryce-australia-2021",
@@ -808,9 +808,9 @@
       "caseId": "unesco-ethics-ai-global-standard-2021",
       "kind": "primary",
       "url": "https://www.unesco.org/en/artificial-intelligence/recommendation-ethics",
-      "status": 503,
+      "status": 200,
       "ok": true,
-      "classification": "waf_gated_authentic"
+      "classification": "verified_open"
     },
     {
       "caseId": "disc-aHR0cHM6Ly93d3",
