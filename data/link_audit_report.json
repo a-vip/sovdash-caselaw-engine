@@ -1,9 +1,9 @@
 {
-  "auditedAt": "2026-12-19T10:07:11.936Z",
+  "auditedAt": "2026-12-20T10:12:55.040Z",
   "totalUrlsChecked": 111,
-  "verifiedOpenCount": 79,
+  "verifiedOpenCount": 77,
   "wafGatedAuthenticCount": 24,
-  "networkWarningCount": 7,
+  "networkWarningCount": 9,
   "deadCount": 1,
   "primaryDeadWithWorkingSecondary": [
     {
@@ -344,7 +344,7 @@
       "caseId": "mobley-v-workday-ndcal-2024",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/66826696/mobley-v-workday-inc/",
-      "status": 202,
+      "status": 200,
       "ok": true,
       "classification": "verified_open"
     },
@@ -424,9 +424,9 @@
       "caseId": "quoine-v-b2c2-sgca-2020",
       "kind": "primary",
       "url": "https://www.elitigation.sg/gd/s/2020_SGCAI_2",
-      "status": 0,
+      "status": 200,
       "ok": true,
-      "classification": "network_warning:TimeoutError"
+      "classification": "verified_open"
     },
     {
       "caseId": "robodebt-pryce-australia-2021",
@@ -464,9 +464,9 @@
       "caseId": "korea-kakao-pay-pipc-2025",
       "kind": "primary",
       "url": "https://www.pipc.go.kr/eng/index.do",
-      "status": 200,
+      "status": 0,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "network_warning:TimeoutError"
     },
     {
       "caseId": "katiba-worldcoin-kenya-2025",
@@ -528,9 +528,9 @@
       "caseId": "thaler-dabus-southafrica-2021",
       "kind": "primary",
       "url": "https://www.cipc.co.za/",
-      "status": 200,
+      "status": 0,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "network_warning:TimeoutError"
     },
     {
       "caseId": "stf-adi-6387-brazil-2020",
@@ -776,9 +776,9 @@
       "caseId": "canada-privacy-clearview-pipeda-2021",
       "kind": "primary",
       "url": "https://www.priv.gc.ca/en/opc-actions-and-decisions/investigations/investigations-into-businesses/2021/pipeda-2021-001/",
-      "status": 200,
+      "status": 0,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "network_warning:TimeoutError"
     },
     {
       "caseId": "japan-jpo-ai-copyright-guidelines-2024",
