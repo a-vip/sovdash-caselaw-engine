@@ -1,9 +1,9 @@
 {
-  "auditedAt": "2026-12-20T10:12:55.040Z",
+  "auditedAt": "2026-12-21T11:55:38.085Z",
   "totalUrlsChecked": 111,
-  "verifiedOpenCount": 77,
+  "verifiedOpenCount": 80,
   "wafGatedAuthenticCount": 24,
-  "networkWarningCount": 9,
+  "networkWarningCount": 6,
   "deadCount": 1,
   "primaryDeadWithWorkingSecondary": [
     {
@@ -368,7 +368,7 @@
       "caseId": "concord-v-anthropic-ndcal-2024",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/68894808/concord-music-group-inc-v-anthropic-pbc/",
-      "status": 202,
+      "status": 200,
       "ok": true,
       "classification": "verified_open"
     },
@@ -464,9 +464,9 @@
       "caseId": "korea-kakao-pay-pipc-2025",
       "kind": "primary",
       "url": "https://www.pipc.go.kr/eng/index.do",
-      "status": 0,
+      "status": 200,
       "ok": true,
-      "classification": "network_warning:TimeoutError"
+      "classification": "verified_open"
     },
     {
       "caseId": "katiba-worldcoin-kenya-2025",
@@ -528,9 +528,9 @@
       "caseId": "thaler-dabus-southafrica-2021",
       "kind": "primary",
       "url": "https://www.cipc.co.za/",
-      "status": 0,
+      "status": 200,
       "ok": true,
-      "classification": "network_warning:TimeoutError"
+      "classification": "verified_open"
     },
     {
       "caseId": "stf-adi-6387-brazil-2020",
@@ -776,9 +776,9 @@
       "caseId": "canada-privacy-clearview-pipeda-2021",
       "kind": "primary",
       "url": "https://www.priv.gc.ca/en/opc-actions-and-decisions/investigations/investigations-into-businesses/2021/pipeda-2021-001/",
-      "status": 0,
+      "status": 200,
       "ok": true,
-      "classification": "network_warning:TimeoutError"
+      "classification": "verified_open"
     },
     {
       "caseId": "japan-jpo-ai-copyright-guidelines-2024",
