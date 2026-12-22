@@ -1,7 +1,7 @@
 {
-  "auditedAt": "2026-12-21T11:55:38.085Z",
+  "auditedAt": "2026-12-22T11:42:34.795Z",
   "totalUrlsChecked": 111,
-  "verifiedOpenCount": 80,
+  "verifiedOpenCount": 72,
   "wafGatedAuthenticCount": 24,
   "networkWarningCount": 6,
   "deadCount": 1,
@@ -288,49 +288,49 @@
       "caseId": "nyt-v-openai-sdny-2023",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/68117049/the-new-york-times-company-v-microsoft-corporation/",
-      "status": 200,
+      "status": 405,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "other"
     },
     {
       "caseId": "andersen-v-stability-ndcal-2023",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/66732129/andersen-v-stability-ai-ltd/",
-      "status": 200,
+      "status": 405,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "other"
     },
     {
       "caseId": "kadrey-v-meta-ndcal-2023",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/67569326/kadrey-v-meta-platforms-inc/",
-      "status": 200,
+      "status": 405,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "other"
     },
     {
       "caseId": "bartz-v-anthropic-ndcal-2024",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/69058235/bartz-v-anthropic-pbc/",
-      "status": 200,
+      "status": 405,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "other"
     },
     {
       "caseId": "thomson-reuters-v-ross-del-2025",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/17148573/thomson-reuters-enterprise-centre-gmbh-v-ross-intelligence-inc/",
-      "status": 200,
+      "status": 405,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "other"
     },
     {
       "caseId": "mata-v-avianca-sdny-2023",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/63107798/mata-v-avianca-inc/",
-      "status": 200,
+      "status": 405,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "other"
     },
     {
       "caseId": "moffatt-v-air-canada-bccrt-2024",
@@ -344,9 +344,9 @@
       "caseId": "mobley-v-workday-ndcal-2024",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/66826696/mobley-v-workday-inc/",
-      "status": 200,
+      "status": 405,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "other"
     },
     {
       "caseId": "aclu-v-clearview-il-2022",
@@ -368,9 +368,9 @@
       "caseId": "concord-v-anthropic-ndcal-2024",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/68894808/concord-music-group-inc-v-anthropic-pbc/",
-      "status": 200,
+      "status": 405,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "other"
     },
     {
       "caseId": "puttaswamy-india-2017",
