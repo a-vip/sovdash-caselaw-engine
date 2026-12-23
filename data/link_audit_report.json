@@ -1,9 +1,9 @@
 {
-  "auditedAt": "2026-12-22T11:42:34.795Z",
+  "auditedAt": "2026-12-23T11:33:58.713Z",
   "totalUrlsChecked": 111,
-  "verifiedOpenCount": 72,
+  "verifiedOpenCount": 73,
   "wafGatedAuthenticCount": 24,
-  "networkWarningCount": 6,
+  "networkWarningCount": 7,
   "deadCount": 1,
   "primaryDeadWithWorkingSecondary": [
     {
@@ -288,17 +288,17 @@
       "caseId": "nyt-v-openai-sdny-2023",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/68117049/the-new-york-times-company-v-microsoft-corporation/",
-      "status": 405,
+      "status": 200,
       "ok": true,
-      "classification": "other"
+      "classification": "verified_open"
     },
     {
       "caseId": "andersen-v-stability-ndcal-2023",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/66732129/andersen-v-stability-ai-ltd/",
-      "status": 405,
+      "status": 200,
       "ok": true,
-      "classification": "other"
+      "classification": "verified_open"
     },
     {
       "caseId": "kadrey-v-meta-ndcal-2023",
@@ -808,9 +808,9 @@
       "caseId": "unesco-ethics-ai-global-standard-2021",
       "kind": "primary",
       "url": "https://www.unesco.org/en/artificial-intelligence/recommendation-ethics",
-      "status": 200,
+      "status": 0,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "network_warning:TypeError"
     },
     {
       "caseId": "disc-aHR0cHM6Ly93d3",
