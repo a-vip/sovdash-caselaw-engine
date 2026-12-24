@@ -1,9 +1,9 @@
 {
-  "auditedAt": "2026-12-23T11:33:58.713Z",
+  "auditedAt": "2026-12-24T11:36:42.578Z",
   "totalUrlsChecked": 111,
-  "verifiedOpenCount": 73,
-  "wafGatedAuthenticCount": 24,
-  "networkWarningCount": 7,
+  "verifiedOpenCount": 71,
+  "wafGatedAuthenticCount": 25,
+  "networkWarningCount": 14,
   "deadCount": 1,
   "primaryDeadWithWorkingSecondary": [
     {
@@ -32,9 +32,9 @@
       "caseId": "schrems-ii-cjeu-2020",
       "kind": "primary",
       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62018CJ0311",
-      "status": 202,
+      "status": 0,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "network_warning:TimeoutError"
     },
     {
       "caseId": "schrems-ii-cjeu-2020",
@@ -48,33 +48,33 @@
       "caseId": "schufa-scoring-cjeu-2023",
       "kind": "primary",
       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62021CJ0634",
-      "status": 202,
+      "status": 0,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "network_warning:TimeoutError"
     },
     {
       "caseId": "google-spain-cjeu-2014",
       "kind": "primary",
       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62012CJ0131",
-      "status": 202,
+      "status": 0,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "network_warning:TimeoutError"
     },
     {
       "caseId": "ligue-droits-humains-pnr-cjeu-2022",
       "kind": "primary",
       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62019CJ0817",
-      "status": 202,
+      "status": 0,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "network_warning:TimeoutError"
     },
     {
       "caseId": "la-quadrature-du-net-cjeu-2020",
       "kind": "primary",
       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62018CJ0511",
-      "status": 202,
+      "status": 0,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "network_warning:TimeoutError"
     },
     {
       "caseId": "big-brother-watch-ecthr-2021",
@@ -152,9 +152,9 @@
       "caseId": "kneschke-v-laion-hamburg-2024",
       "kind": "primary",
       "url": "https://openjur.de/u/2495651.html",
-      "status": 200,
+      "status": 403,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "waf_gated_authentic"
     },
     {
       "caseId": "kneschke-v-laion-hamburg-2024",
@@ -184,9 +184,9 @@
       "caseId": "deliveroo-frank-bologna-2020",
       "kind": "primary",
       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52021PC0762",
-      "status": 202,
+      "status": 0,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "network_warning:TimeoutError"
     },
     {
       "caseId": "deliveroo-frank-bologna-2020",
@@ -304,33 +304,33 @@
       "caseId": "kadrey-v-meta-ndcal-2023",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/67569326/kadrey-v-meta-platforms-inc/",
-      "status": 405,
+      "status": 200,
       "ok": true,
-      "classification": "other"
+      "classification": "verified_open"
     },
     {
       "caseId": "bartz-v-anthropic-ndcal-2024",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/69058235/bartz-v-anthropic-pbc/",
-      "status": 405,
+      "status": 200,
       "ok": true,
-      "classification": "other"
+      "classification": "verified_open"
     },
     {
       "caseId": "thomson-reuters-v-ross-del-2025",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/17148573/thomson-reuters-enterprise-centre-gmbh-v-ross-intelligence-inc/",
-      "status": 405,
+      "status": 200,
       "ok": true,
-      "classification": "other"
+      "classification": "verified_open"
     },
     {
       "caseId": "mata-v-avianca-sdny-2023",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/63107798/mata-v-avianca-inc/",
-      "status": 405,
+      "status": 200,
       "ok": true,
-      "classification": "other"
+      "classification": "verified_open"
     },
     {
       "caseId": "moffatt-v-air-canada-bccrt-2024",
@@ -344,9 +344,9 @@
       "caseId": "mobley-v-workday-ndcal-2024",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/66826696/mobley-v-workday-inc/",
-      "status": 405,
+      "status": 200,
       "ok": true,
-      "classification": "other"
+      "classification": "verified_open"
     },
     {
       "caseId": "aclu-v-clearview-il-2022",
@@ -368,9 +368,9 @@
       "caseId": "concord-v-anthropic-ndcal-2024",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/68894808/concord-music-group-inc-v-anthropic-pbc/",
-      "status": 405,
+      "status": 202,
       "ok": true,
-      "classification": "other"
+      "classification": "verified_open"
     },
     {
       "caseId": "puttaswamy-india-2017",
@@ -704,9 +704,9 @@
       "caseId": "gema-v-openai-munich-2025",
       "kind": "secondary",
       "url": "https://eur-lex.europa.eu/eli/dir/2019/790/oj",
-      "status": 202,
+      "status": 0,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "network_warning:TimeoutError"
     },
     {
       "caseId": "dpc-x-ai-grok-ireland-2024",
@@ -736,9 +736,9 @@
       "caseId": "austria-dsb-schrems-nyob-ai-2024",
       "kind": "primary",
       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62022CJ0203",
-      "status": 202,
+      "status": 0,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "network_warning:TimeoutError"
     },
     {
       "caseId": "india-subhashish-bose-deepfake-2025",
@@ -808,9 +808,9 @@
       "caseId": "unesco-ethics-ai-global-standard-2021",
       "kind": "primary",
       "url": "https://www.unesco.org/en/artificial-intelligence/recommendation-ethics",
-      "status": 0,
+      "status": 200,
       "ok": true,
-      "classification": "network_warning:TypeError"
+      "classification": "verified_open"
     },
     {
       "caseId": "disc-aHR0cHM6Ly93d3",
