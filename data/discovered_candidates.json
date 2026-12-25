@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T11:35:52.802Z",
+  "generatedAt": "2026-12-25T11:36:14.264Z",
   "feedStatus": [
     {
       "source": "HUDOC ECHR",
@@ -13,8 +13,8 @@
     },
     {
       "source": "EUR-Lex Official Journal",
-      "ok": false,
-      "error": "HTTP 502 from https://eur-lex.europa.eu/EN/display-feed.rss?rssId=162"
+      "ok": true,
+      "foundCount": 0
     },
     {
       "source": "EFF Legal Updates",
