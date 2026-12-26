@@ -1,7 +1,7 @@
 {
   "version": "2.0.0",
   "engineRepo": "https://github.com/a-vip/sovdash-caselaw-engine",
-  "generatedAt": "2026-12-25T11:36:48.087Z",
+  "generatedAt": "2026-12-26T11:02:47.323Z",
   "count": 102,
   "apexCount": 34,
   "globalSouthCount": 25,
@@ -39,8 +39,8 @@
       "secondaryUrl": "https://curia.europa.eu/",
       "primaryDocLabel": "CJEU Grand Chamber Judgment (EUR-Lex)",
       "sourceLabel": "EUR-Lex Official Union Law",
-      "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "verificationStatus": "network_warning:TimeoutError",
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "schufa-scoring-cjeu-2023",
@@ -73,8 +73,8 @@
       "secondaryUrl": null,
       "primaryDocLabel": "CJEU Official Judgment (EUR-Lex)",
       "sourceLabel": "EUR-Lex Official Union Law",
-      "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "verificationStatus": "network_warning:TimeoutError",
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "google-spain-cjeu-2014",
@@ -107,8 +107,8 @@
       "secondaryUrl": null,
       "primaryDocLabel": "CJEU Grand Chamber Judgment (EUR-Lex)",
       "sourceLabel": "EUR-Lex Official Union Law",
-      "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "verificationStatus": "network_warning:TimeoutError",
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "ligue-droits-humains-pnr-cjeu-2022",
@@ -141,8 +141,8 @@
       "secondaryUrl": null,
       "primaryDocLabel": "CJEU Grand Chamber Judgment (EUR-Lex)",
       "sourceLabel": "EUR-Lex Official Union Law",
-      "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "verificationStatus": "network_warning:TimeoutError",
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "la-quadrature-du-net-cjeu-2020",
@@ -175,8 +175,8 @@
       "secondaryUrl": null,
       "primaryDocLabel": "CJEU Grand Chamber Judgment (EUR-Lex)",
       "sourceLabel": "EUR-Lex Official Union Law",
-      "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "verificationStatus": "network_warning:TimeoutError",
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "big-brother-watch-ecthr-2021",
@@ -210,7 +210,7 @@
       "primaryDocLabel": "ECtHR Grand Chamber Judgment (HUDOC)",
       "sourceLabel": "Council of Europe HUDOC",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "pietrzak-ecthr-2024",
@@ -244,7 +244,7 @@
       "primaryDocLabel": "ECtHR Official Judgment (HUDOC)",
       "sourceLabel": "Council of Europe HUDOC",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "glukhin-russia-ecthr-2023",
@@ -278,7 +278,7 @@
       "primaryDocLabel": "ECtHR Judgment on FRT (HUDOC)",
       "sourceLabel": "Council of Europe HUDOC",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "getty-v-stability-ukhc-2025",
@@ -312,7 +312,7 @@
       "primaryDocLabel": "Approved High Court Judgment (BAILII)",
       "sourceLabel": "BAILII British & Irish Legal Information",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "thaler-v-comptroller-uksc-2023",
@@ -345,7 +345,7 @@
       "primaryDocLabel": "UK Supreme Court Judgment (BAILII)",
       "sourceLabel": "UK Supreme Court / BAILII",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "bridges-v-south-wales-police-ewca-2020",
@@ -380,7 +380,7 @@
       "primaryDocLabel": "Court of Appeal Judgment (BAILII)",
       "sourceLabel": "BAILII Official Law Report",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "syri-njcm-netherlands-2020",
@@ -414,7 +414,7 @@
       "primaryDocLabel": "Dutch Judiciary Official Ruling (Rechtspraak)",
       "sourceLabel": "Rechtspraak.nl Judiciary",
       "verificationStatus": "waf_gated_authentic",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "conseil-const-jo2024-france-2023",
@@ -448,7 +448,7 @@
       "primaryDocLabel": "Conseil constitutionnel Official Decision",
       "sourceLabel": "Conseil constitutionnel France",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "kneschke-v-laion-hamburg-2024",
@@ -482,7 +482,7 @@
       "primaryDocLabel": "LG Hamburg Judgment Full Text (openJur)",
       "sourceLabel": "openJur / German Federal Law",
       "verificationStatus": "waf_gated_authentic",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "cnil-clearview-france-2022",
@@ -516,7 +516,7 @@
       "primaryDocLabel": "CNIL Sanction Decision (Légifrance)",
       "sourceLabel": "Légifrance Official Gazette",
       "verificationStatus": "waf_gated_authentic",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "garante-chatgpt-italy-2023",
@@ -549,7 +549,7 @@
       "primaryDocLabel": "Garante Official Order (Docweb 9870832)",
       "sourceLabel": "Garante Privacy Italy",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "deliveroo-frank-bologna-2020",
@@ -582,8 +582,8 @@
       "secondaryUrl": "https://www.lavorodirittieuropa.it/",
       "primaryDocLabel": "EU Platform Work Directive Record Citing Bologna Frank Ruling",
       "sourceLabel": "EUR-Lex / Italian Labor Jurisprudence",
-      "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "verificationStatus": "network_warning:TimeoutError",
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "ico-serco-biometrics-uk-2024",
@@ -617,7 +617,7 @@
       "primaryDocLabel": "ICO Official Enforcement Release",
       "sourceLabel": "UK Information Commissioner's Office",
       "verificationStatus": "waf_gated_authentic",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "edpb-opinion-ai-models-2024",
@@ -650,7 +650,7 @@
       "primaryDocLabel": "EDPB Official Art. 64 Opinion",
       "sourceLabel": "European Data Protection Board",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "google-v-oracle-scotus-2021",
@@ -684,7 +684,7 @@
       "primaryDocLabel": "SCOTUS Slip Opinion PDF (593 U.S. 1)",
       "sourceLabel": "U.S. Supreme Court Official Opinions",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "moody-v-netchoice-scotus-2024",
@@ -718,7 +718,7 @@
       "primaryDocLabel": "SCOTUS Slip Opinion PDF (603 U.S. 707)",
       "sourceLabel": "U.S. Supreme Court Official Opinions",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "van-buren-v-us-scotus-2021",
@@ -751,7 +751,7 @@
       "primaryDocLabel": "SCOTUS Slip Opinion PDF (593 U.S. 374)",
       "sourceLabel": "U.S. Supreme Court Official Opinions",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "authors-guild-v-google-2cir-2015",
@@ -784,7 +784,7 @@
       "primaryDocLabel": "2nd Circuit Opinion (Justia LII)",
       "sourceLabel": "U.S. 2nd Circuit / Justia",
       "verificationStatus": "waf_gated_authentic",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "hiq-v-linkedin-9cir-2022",
@@ -817,7 +817,7 @@
       "primaryDocLabel": "9th Circuit Opinion (Justia)",
       "sourceLabel": "U.S. 9th Circuit / Justia",
       "verificationStatus": "waf_gated_authentic",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "thaler-v-vidal-fedcir-2022",
@@ -850,7 +850,7 @@
       "primaryDocLabel": "Federal Circuit Opinion (Justia)",
       "sourceLabel": "U.S. Federal Circuit / Justia",
       "verificationStatus": "waf_gated_authentic",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "thaler-v-perlmutter-dc-2023",
@@ -883,7 +883,7 @@
       "primaryDocLabel": "Federal Appellate Docket (CourtListener)",
       "sourceLabel": "CourtListener / U.S. Federal Courts",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "state-v-loomis-wis-2016",
@@ -916,7 +916,7 @@
       "primaryDocLabel": "Wisconsin Supreme Court Opinion (Justia)",
       "sourceLabel": "Wisconsin Supreme Court / Justia",
       "verificationStatus": "waf_gated_authentic",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "rosenbach-v-six-flags-ill-2019",
@@ -949,7 +949,7 @@
       "primaryDocLabel": "Illinois Supreme Court Opinion (Justia)",
       "sourceLabel": "Illinois Supreme Court / Justia",
       "verificationStatus": "waf_gated_authentic",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "nyt-v-openai-sdny-2023",
@@ -983,7 +983,7 @@
       "primaryDocLabel": "S.D.N.Y. Live Docket (CourtListener)",
       "sourceLabel": "CourtListener / RECAP Archive",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "andersen-v-stability-ndcal-2023",
@@ -1017,7 +1017,7 @@
       "primaryDocLabel": "N.D. Cal. Docket & Orders (CourtListener)",
       "sourceLabel": "CourtListener / RECAP Archive",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "kadrey-v-meta-ndcal-2023",
@@ -1050,7 +1050,7 @@
       "primaryDocLabel": "N.D. Cal. Docket & MSJ Rulings (CourtListener)",
       "sourceLabel": "CourtListener / RECAP Archive",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "bartz-v-anthropic-ndcal-2024",
@@ -1084,7 +1084,7 @@
       "primaryDocLabel": "N.D. Cal. Summary Judgment Order (CourtListener)",
       "sourceLabel": "CourtListener / RECAP Archive",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "thomson-reuters-v-ross-del-2025",
@@ -1117,7 +1117,7 @@
       "primaryDocLabel": "D. Del. Summary Judgment Opinion (CourtListener)",
       "sourceLabel": "CourtListener / U.S. District Court D. Del.",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "mata-v-avianca-sdny-2023",
@@ -1150,7 +1150,7 @@
       "primaryDocLabel": "S.D.N.Y. Sanctions Opinion & Docket (CourtListener)",
       "sourceLabel": "CourtListener / RECAP Archive",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "moffatt-v-air-canada-bccrt-2024",
@@ -1183,7 +1183,7 @@
       "primaryDocLabel": "Official Tribunal Decision (CanLII)",
       "sourceLabel": "CanLII Canadian Legal Information",
       "verificationStatus": "waf_gated_authentic",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "mobley-v-workday-ndcal-2024",
@@ -1217,7 +1217,7 @@
       "primaryDocLabel": "N.D. Cal. Order Denying Dismissal (CourtListener)",
       "sourceLabel": "CourtListener / RECAP Archive",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "aclu-v-clearview-il-2022",
@@ -1250,7 +1250,7 @@
       "primaryDocLabel": "Case File & Settlement Order Archive (ACLU)",
       "sourceLabel": "ACLU Official Case Docket",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "gonzalez-v-google-scotus-2023",
@@ -1284,7 +1284,7 @@
       "primaryDocLabel": "SCOTUS Per Curiam Opinion PDF (598 U.S. 617)",
       "sourceLabel": "U.S. Supreme Court Official Opinions",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "concord-v-anthropic-ndcal-2024",
@@ -1317,7 +1317,7 @@
       "primaryDocLabel": "N.D. Cal. Docket & Orders (CourtListener)",
       "sourceLabel": "CourtListener / RECAP Archive",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "puttaswamy-india-2017",
@@ -1351,7 +1351,7 @@
       "primaryDocLabel": "9-Judge Constitutional Judgment (Indian Kanoon)",
       "sourceLabel": "Supreme Court of India / Indian Kanoon",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "arijit-singh-ai-voice-bombay-2024",
@@ -1385,7 +1385,7 @@
       "primaryDocLabel": "Bombay High Court Order Record (Indian Kanoon)",
       "sourceLabel": "Bombay High Court / Indian Kanoon",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "anil-kapoor-deepfake-delhi-2023",
@@ -1419,7 +1419,7 @@
       "primaryDocLabel": "Delhi High Court Injunction Record (Indian Kanoon)",
       "sourceLabel": "Delhi High Court / Indian Kanoon",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "li-v-liu-beijing-internet-2023",
@@ -1452,7 +1452,7 @@
       "primaryDocLabel": "Beijing Internet Court Official Portal",
       "sourceLabel": "Beijing Internet Court Official Portal",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "guangzhou-ultraman-ai-2024",
@@ -1486,7 +1486,7 @@
       "primaryDocLabel": "Supreme People's Court / Chinese Judiciary Gazette",
       "sourceLabel": "People's Courts of China",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "guo-bing-safari-facial-china-2021",
@@ -1520,7 +1520,7 @@
       "primaryDocLabel": "Supreme People's Court Official Portal",
       "sourceLabel": "People's Courts of China",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "quoine-v-b2c2-sgca-2020",
@@ -1553,7 +1553,7 @@
       "primaryDocLabel": "Singapore Court of Appeal Judgment (eLitigation)",
       "sourceLabel": "Singapore Judiciary eLitigation",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "robodebt-pryce-australia-2021",
@@ -1587,7 +1587,7 @@
       "primaryDocLabel": "Federal Court Judgment (AustLII) & Case Hub",
       "sourceLabel": "AustLII / Federal Court of Australia",
       "verificationStatus": "waf_gated_authentic",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "thaler-australia-fcafc-2022",
@@ -1620,7 +1620,7 @@
       "primaryDocLabel": "Full Federal Court Judgment (AustLII)",
       "sourceLabel": "AustLII Australasian Legal Information",
       "verificationStatus": "waf_gated_authentic",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "clearview-oaic-australia-2021",
@@ -1653,7 +1653,7 @@
       "primaryDocLabel": "OAIC Official Determination Release",
       "sourceLabel": "Office of the Australian Information Commissioner",
       "verificationStatus": "waf_gated_authentic",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "pipc-worldcoin-korea-2024",
@@ -1686,7 +1686,7 @@
       "primaryDocLabel": "PIPC English Official Decisions Portal",
       "sourceLabel": "South Korea PIPC Official Portal",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "katiba-worldcoin-kenya-2025",
@@ -1720,7 +1720,7 @@
       "primaryDocLabel": "High Court Constitutional Judgment (KenyaLaw AKN)",
       "sourceLabel": "National Council for Law Reporting (KenyaLaw)",
       "verificationStatus": "network_warning:TypeError",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "katiba-huduma-namba-kenya-2021",
@@ -1754,7 +1754,7 @@
       "primaryDocLabel": "High Court Judgment (KenyaLaw AKN)",
       "sourceLabel": "National Council for Law Reporting (KenyaLaw)",
       "verificationStatus": "network_warning:TypeError",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "motaung-v-sama-meta-kenya-2023",
@@ -1788,7 +1788,7 @@
       "primaryDocLabel": "KenyaLaw Official Judiciary Archive",
       "sourceLabel": "National Council for Law Reporting (KenyaLaw)",
       "verificationStatus": "network_warning:TypeError",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "amabhungane-rica-zacc-2021",
@@ -1822,7 +1822,7 @@
       "primaryDocLabel": "Constitutional Court Judgment (SAFLII)",
       "sourceLabel": "SAFLII Southern African Legal Information",
       "verificationStatus": "waf_gated_authentic",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "mavundla-ai-citations-za-2025",
@@ -1855,7 +1855,7 @@
       "primaryDocLabel": "KZN High Court Judgment (SAFLII)",
       "sourceLabel": "SAFLII Southern African Legal Information",
       "verificationStatus": "waf_gated_authentic",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "serap-ecowas-twitter-2022",
@@ -1889,7 +1889,7 @@
       "primaryDocLabel": "ECOWAS Court Official Judgments Portal",
       "sourceLabel": "ECOWAS Community Court of Justice",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "thaler-dabus-southafrica-2021",
@@ -1922,7 +1922,7 @@
       "primaryDocLabel": "CIPC Official Patent Registry Authority",
       "sourceLabel": "South Africa CIPC Official Registry",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "stf-adi-6387-brazil-2020",
@@ -1956,7 +1956,7 @@
       "primaryDocLabel": "STF Official Case Record (Incidente 5895165)",
       "sourceLabel": "Supremo Tribunal Federal Brazil",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "anpd-meta-ai-brazil-2024",
@@ -1989,7 +1989,7 @@
       "primaryDocLabel": "ANPD Brazil Official Regulatory Portal",
       "sourceLabel": "ANPD Brazil Official Portal",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "colombia-t323-24-chatgpt-2024",
@@ -2023,7 +2023,7 @@
       "primaryDocLabel": "Corte Constitucional Full Opinion (T-323-24)",
       "sourceLabel": "Corte Constitucional de Colombia",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "chile-emotiv-neurodata-2023",
@@ -2057,7 +2057,7 @@
       "primaryDocLabel": "Poder Judicial de Chile Official Portal",
       "sourceLabel": "Supreme Court of Chile (PJUD)",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "mexico-scjn-panaut-2022",
@@ -2090,7 +2090,7 @@
       "primaryDocLabel": "SCJN Official Press Release No. 137/2022 (PDF)",
       "sourceLabel": "Supreme Court of Mexico (SCJN)",
       "verificationStatus": "dead_404",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "argentina-caba-frt-odia-2022",
@@ -2124,7 +2124,7 @@
       "primaryDocLabel": "ODIA Official Case Portal (Expte. 3194/2020-0)",
       "sourceLabel": "ODIA / Buenos Aires Judiciary",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "brazil-tse-deepfake-res23732-2024",
@@ -2158,7 +2158,7 @@
       "primaryDocLabel": "Superior Electoral Court Official Portal",
       "sourceLabel": "Superior Electoral Court of Brazil (TSE)",
       "verificationStatus": "waf_gated_authentic",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "icj-autonomous-weapons-nuclear-advisory",
@@ -2192,7 +2192,7 @@
       "primaryDocLabel": "International Court of Justice Official Jurisprudence",
       "sourceLabel": "ICJ The Hague",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "feist-v-rural-scotus-1991",
@@ -2226,7 +2226,7 @@
       "primaryDocLabel": "Supreme Court Opinion (Justia U.S. Reports)",
       "sourceLabel": "U.S. Supreme Court / Justia",
       "verificationStatus": "waf_gated_authentic",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "sega-v-accolade-9cir-1992",
@@ -2259,7 +2259,7 @@
       "primaryDocLabel": "9th Circuit Published Opinion (Justia)",
       "sourceLabel": "U.S. 9th Circuit / Justia",
       "verificationStatus": "waf_gated_authentic",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "carpenter-v-us-scotus-2018",
@@ -2293,7 +2293,7 @@
       "primaryDocLabel": "SCOTUS Slip Opinion PDF (585 U.S. 296)",
       "sourceLabel": "U.S. Supreme Court Official Opinions",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "narayanan-v-usco-thaler-alt",
@@ -2326,7 +2326,7 @@
       "primaryDocLabel": "Official USCO Determination PDF",
       "sourceLabel": "U.S. Copyright Office",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "realpage-antitrust-doj-mdtenn-2024",
@@ -2359,7 +2359,7 @@
       "primaryDocLabel": "DOJ Antitrust Complaint & Press Docket",
       "sourceLabel": "U.S. Department of Justice",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "walters-v-openai-ga-2025",
@@ -2393,7 +2393,7 @@
       "primaryDocLabel": "Dockets & Removal Record (CourtListener)",
       "sourceLabel": "CourtListener / Georgia Superior Court",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "rite-aid-ftc-frt-ban-2023",
@@ -2426,7 +2426,7 @@
       "primaryDocLabel": "FTC Official Enforcement Case File",
       "sourceLabel": "U.S. Federal Trade Commission",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "houston-teachers-evaas-2017",
@@ -2459,7 +2459,7 @@
       "primaryDocLabel": "Federal Opinion Summary & Record",
       "sourceLabel": "U.S. District Court S.D. Tex.",
       "verificationStatus": "waf_gated_authentic",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "bipa-aclu-scotus-google-photos-2019",
@@ -2493,7 +2493,7 @@
       "primaryDocLabel": "9th Circuit Opinion (Justia)",
       "sourceLabel": "U.S. 9th Circuit / Justia",
       "verificationStatus": "waf_gated_authentic",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "gema-v-openai-munich-2025",
@@ -2527,7 +2527,7 @@
       "primaryDocLabel": "German Statutory § 44b & EU DSM Directive Text",
       "sourceLabel": "German Federal Ministry of Justice / EUR-Lex",
       "verificationStatus": "network_warning:TimeoutError",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "dpc-x-ai-grok-ireland-2024",
@@ -2561,7 +2561,7 @@
       "primaryDocLabel": "Irish DPC Official Outcome Notice",
       "sourceLabel": "Data Protection Commission Ireland",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "france-autorite-concurrence-google-2024",
@@ -2595,7 +2595,7 @@
       "primaryDocLabel": "Autorité de la concurrence Official Decision",
       "sourceLabel": "Autorité de la concurrence France",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "norway-datatilsynet-grindr-2021",
@@ -2628,7 +2628,7 @@
       "primaryDocLabel": "Datatilsynet Official Appellate Decision",
       "sourceLabel": "Norwegian Data Protection Authority",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "austria-dsb-schrems-nyob-ai-2024",
@@ -2662,8 +2662,8 @@
       "secondaryUrl": null,
       "primaryDocLabel": "CJEU 2025 Official Judgment (EUR-Lex)",
       "sourceLabel": "EUR-Lex Official Union Law",
-      "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "verificationStatus": "network_warning:TimeoutError",
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "india-subhashish-bose-deepfake-2025",
@@ -2697,7 +2697,7 @@
       "primaryDocLabel": "Delhi High Court Record (Indian Kanoon)",
       "sourceLabel": "Delhi High Court / Indian Kanoon",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "beijing-ai-voice-personality-2024",
@@ -2730,7 +2730,7 @@
       "primaryDocLabel": "Beijing Internet Court Official English Case Index",
       "sourceLabel": "Beijing Internet Court",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "korea-kakao-pay-pipc-2025",
@@ -2763,7 +2763,7 @@
       "primaryDocLabel": "PIPC Official Decisions Portal",
       "sourceLabel": "South Korea PIPC Official Portal",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "brazil-superior-court-facial-transit-2023",
@@ -2798,7 +2798,7 @@
       "primaryDocLabel": "São Paulo Court of Justice Official Portal",
       "sourceLabel": "Tribunal de Justiça de São Paulo",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "south-africa-sasria-discretionary-ai-note",
@@ -2831,7 +2831,7 @@
       "primaryDocLabel": "SAFLII Official South African Case Archive",
       "sourceLabel": "SAFLII Southern African Legal Information",
       "verificationStatus": "waf_gated_authentic",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "uk-harbers-zhang-chatgpt-tribunal-2023",
@@ -2864,7 +2864,7 @@
       "primaryDocLabel": "UK First-tier Tribunal Decision (BAILII)",
       "sourceLabel": "BAILII Official Law Report",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "canada-privacy-clearview-pipeda-2021",
@@ -2897,7 +2897,7 @@
       "primaryDocLabel": "OPC Official Investigation Report (#2021-001)",
       "sourceLabel": "Office of the Privacy Commissioner of Canada",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "japan-jpo-ai-copyright-guidelines-2024",
@@ -2930,7 +2930,7 @@
       "primaryDocLabel": "Agency for Cultural Affairs Official Policy Portal",
       "sourceLabel": "Government of Japan (Bunkacho)",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "us-sec-delphia-global-predictions-2024",
@@ -2964,7 +2964,7 @@
       "primaryDocLabel": "SEC Official Enforcement Order Release",
       "sourceLabel": "U.S. Securities & Exchange Commission",
       "verificationStatus": "waf_gated_authentic",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "inter-american-hr-ai-ethics-2025",
@@ -2997,7 +2997,7 @@
       "primaryDocLabel": "Inter-American Court Official Portal",
       "sourceLabel": "Inter-American Court of Human Rights",
       "verificationStatus": "waf_gated_authentic",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "unesco-ethics-ai-global-standard-2021",
@@ -3030,7 +3030,7 @@
       "primaryDocLabel": "UNESCO Official Normative Text Portal",
       "sourceLabel": "UNESCO United Nations",
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "auto-echr-001-253954",
@@ -3061,7 +3061,7 @@
       "sourceLabel": "European Court of Human Rights (HUDOC)",
       "autoDiscovered": true,
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "auto-echr-001-253949",
@@ -3092,7 +3092,7 @@
       "sourceLabel": "European Court of Human Rights (HUDOC)",
       "autoDiscovered": true,
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "auto-echr-001-253969",
@@ -3123,7 +3123,7 @@
       "sourceLabel": "European Court of Human Rights (HUDOC)",
       "autoDiscovered": true,
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "auto-echr-003-8699897-12417749",
@@ -3154,7 +3154,7 @@
       "sourceLabel": "European Court of Human Rights (HUDOC)",
       "autoDiscovered": true,
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "auto-echr-003-8622022-12278536",
@@ -3185,7 +3185,7 @@
       "sourceLabel": "European Court of Human Rights (HUDOC)",
       "autoDiscovered": true,
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "auto-echr-001-252316",
@@ -3216,7 +3216,7 @@
       "sourceLabel": "European Court of Human Rights (HUDOC)",
       "autoDiscovered": true,
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "auto-echr-003-8555844-12158047",
@@ -3247,7 +3247,7 @@
       "sourceLabel": "European Court of Human Rights (HUDOC)",
       "autoDiscovered": true,
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "auto-echr-003-8548847-12145859",
@@ -3278,7 +3278,7 @@
       "sourceLabel": "European Court of Human Rights (HUDOC)",
       "autoDiscovered": true,
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "auto-echr-001-251517",
@@ -3309,7 +3309,7 @@
       "sourceLabel": "European Court of Human Rights (HUDOC)",
       "autoDiscovered": true,
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "auto-echr-001-247453",
@@ -3340,7 +3340,7 @@
       "sourceLabel": "European Court of Human Rights (HUDOC)",
       "autoDiscovered": true,
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "auto-echr-001-245866",
@@ -3371,7 +3371,7 @@
       "sourceLabel": "European Court of Human Rights (HUDOC)",
       "autoDiscovered": true,
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "auto-echr-001-244818",
@@ -3402,7 +3402,7 @@
       "sourceLabel": "European Court of Human Rights (HUDOC)",
       "autoDiscovered": true,
       "verificationStatus": "verified_open",
-      "lastVerifiedAt": "2026-12-25"
+      "lastVerifiedAt": "2026-12-26"
     }
   ],
   "discoveredCandidates": [

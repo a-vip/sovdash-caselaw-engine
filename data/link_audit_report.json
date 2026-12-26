@@ -1,9 +1,9 @@
 {
-  "auditedAt": "2026-12-25T11:36:47.817Z",
+  "auditedAt": "2026-12-26T11:02:47.083Z",
   "totalUrlsChecked": 111,
-  "verifiedOpenCount": 79,
+  "verifiedOpenCount": 71,
   "wafGatedAuthenticCount": 25,
-  "networkWarningCount": 6,
+  "networkWarningCount": 14,
   "deadCount": 1,
   "primaryDeadWithWorkingSecondary": [
     {
@@ -32,9 +32,9 @@
       "caseId": "schrems-ii-cjeu-2020",
       "kind": "primary",
       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62018CJ0311",
-      "status": 202,
+      "status": 0,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "network_warning:TimeoutError"
     },
     {
       "caseId": "schrems-ii-cjeu-2020",
@@ -48,33 +48,33 @@
       "caseId": "schufa-scoring-cjeu-2023",
       "kind": "primary",
       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62021CJ0634",
-      "status": 202,
+      "status": 0,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "network_warning:TimeoutError"
     },
     {
       "caseId": "google-spain-cjeu-2014",
       "kind": "primary",
       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62012CJ0131",
-      "status": 202,
+      "status": 0,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "network_warning:TimeoutError"
     },
     {
       "caseId": "ligue-droits-humains-pnr-cjeu-2022",
       "kind": "primary",
       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62019CJ0817",
-      "status": 202,
+      "status": 0,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "network_warning:TimeoutError"
     },
     {
       "caseId": "la-quadrature-du-net-cjeu-2020",
       "kind": "primary",
       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62018CJ0511",
-      "status": 202,
+      "status": 0,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "network_warning:TimeoutError"
     },
     {
       "caseId": "big-brother-watch-ecthr-2021",
@@ -184,9 +184,9 @@
       "caseId": "deliveroo-frank-bologna-2020",
       "kind": "primary",
       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52021PC0762",
-      "status": 202,
+      "status": 0,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "network_warning:TimeoutError"
     },
     {
       "caseId": "deliveroo-frank-bologna-2020",
@@ -344,7 +344,7 @@
       "caseId": "mobley-v-workday-ndcal-2024",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/66826696/mobley-v-workday-inc/",
-      "status": 202,
+      "status": 200,
       "ok": true,
       "classification": "verified_open"
     },
@@ -704,9 +704,9 @@
       "caseId": "gema-v-openai-munich-2025",
       "kind": "secondary",
       "url": "https://eur-lex.europa.eu/eli/dir/2019/790/oj",
-      "status": 202,
+      "status": 0,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "network_warning:TimeoutError"
     },
     {
       "caseId": "dpc-x-ai-grok-ireland-2024",
@@ -736,9 +736,9 @@
       "caseId": "austria-dsb-schrems-nyob-ai-2024",
       "kind": "primary",
       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62022CJ0203",
-      "status": 202,
+      "status": 0,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "network_warning:TimeoutError"
     },
     {
       "caseId": "india-subhashish-bose-deepfake-2025",
