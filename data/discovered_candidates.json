@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T11:01:53.073Z",
+  "generatedAt": "2026-12-27T11:12:41.518Z",
   "feedStatus": [
     {
       "source": "HUDOC ECHR",
@@ -13,8 +13,8 @@
     },
     {
       "source": "EUR-Lex Official Journal",
-      "ok": false,
-      "error": "The operation was aborted due to timeout"
+      "ok": true,
+      "foundCount": 0
     },
     {
       "source": "EFF Legal Updates",
