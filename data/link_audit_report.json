@@ -1,9 +1,9 @@
 {
-  "auditedAt": "2026-12-27T11:13:12.018Z",
+  "auditedAt": "2026-12-28T13:16:09.590Z",
   "totalUrlsChecked": 111,
-  "verifiedOpenCount": 79,
+  "verifiedOpenCount": 78,
   "wafGatedAuthenticCount": 25,
-  "networkWarningCount": 6,
+  "networkWarningCount": 7,
   "deadCount": 1,
   "primaryDeadWithWorkingSecondary": [
     {
@@ -160,9 +160,9 @@
       "caseId": "kneschke-v-laion-hamburg-2024",
       "kind": "secondary",
       "url": "https://www.gesetze-im-internet.de/urhg/__60d.html",
-      "status": 0,
+      "status": 200,
       "ok": true,
-      "classification": "network_warning:TimeoutError"
+      "classification": "verified_open"
     },
     {
       "caseId": "cnil-clearview-france-2022",
@@ -328,7 +328,7 @@
       "caseId": "mata-v-avianca-sdny-2023",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/63107798/mata-v-avianca-inc/",
-      "status": 202,
+      "status": 200,
       "ok": true,
       "classification": "verified_open"
     },
@@ -464,9 +464,9 @@
       "caseId": "korea-kakao-pay-pipc-2025",
       "kind": "primary",
       "url": "https://www.pipc.go.kr/eng/index.do",
-      "status": 200,
+      "status": 0,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "network_warning:TimeoutError"
     },
     {
       "caseId": "katiba-worldcoin-kenya-2025",
@@ -528,9 +528,9 @@
       "caseId": "thaler-dabus-southafrica-2021",
       "kind": "primary",
       "url": "https://www.cipc.co.za/",
-      "status": 200,
+      "status": 0,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "network_warning:TimeoutError"
     },
     {
       "caseId": "stf-adi-6387-brazil-2020",
@@ -696,9 +696,9 @@
       "caseId": "gema-v-openai-munich-2025",
       "kind": "primary",
       "url": "https://www.gesetze-im-internet.de/urhg/__44b.html",
-      "status": 0,
+      "status": 200,
       "ok": true,
-      "classification": "network_warning:TimeoutError"
+      "classification": "verified_open"
     },
     {
       "caseId": "gema-v-openai-munich-2025",
@@ -776,9 +776,9 @@
       "caseId": "canada-privacy-clearview-pipeda-2021",
       "kind": "primary",
       "url": "https://www.priv.gc.ca/en/opc-actions-and-decisions/investigations/investigations-into-businesses/2021/pipeda-2021-001/",
-      "status": 200,
+      "status": 0,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "network_warning:TimeoutError"
     },
     {
       "caseId": "japan-jpo-ai-copyright-guidelines-2024",
