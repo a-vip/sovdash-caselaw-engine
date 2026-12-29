@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T13:15:37.642Z",
+  "generatedAt": "2026-12-29T12:40:16.938Z",
   "feedStatus": [
     {
       "source": "HUDOC ECHR",
@@ -19,7 +19,7 @@
     {
       "source": "EFF Legal Updates",
       "ok": true,
-      "foundCount": 0
+      "foundCount": 1
     },
     {
       "source": "Tech Policy Press",
@@ -37,8 +37,22 @@
       "foundCount": 0
     }
   ],
-  "count": 13,
+  "count": 14,
   "candidates": [
+    {
+      "id": "disc-aHR0cHM6Ly93d3",
+      "title": "Meeting the Moment: Building a Future Where Artificial Intelligence Serves All of Us",
+      "source": "Electronic Frontier Foundation Docket Monitor",
+      "region": "North America",
+      "domainHint": "Surveillance & Biometrics",
+      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-where-artificial-intelligence-serves-all-us",
+      "publishedAt": "Mon, 28 Dec 2026 17:31:10 +0000",
+      "matchedKeywords": [
+        "artificial intelligence"
+      ],
+      "summary": "&lt;div class=&quot;field field--name-body field--type-text-with-summary field--label-hidden&quot;&gt;&lt;div class=&quot;field__items&quot;&gt;&lt;div class=&quot;field__item even&quot;&gt;&lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;We’re at an inflection point for AI, and its future is still being decided. Th",
+      "discoveredAt": "2026-12-29T12:40:16.423Z"
+    },
     {
       "id": "disc-aHR0cHM6Ly93d3",
       "title": "Rewriting Copyright Law for Generative AI Would Hurt Everyone",
