@@ -1,9 +1,9 @@
 {
-  "auditedAt": "2026-12-30T11:57:34.828Z",
+  "auditedAt": "2026-12-31T12:25:25.731Z",
   "totalUrlsChecked": 112,
-  "verifiedOpenCount": 80,
-  "wafGatedAuthenticCount": 25,
-  "networkWarningCount": 6,
+  "verifiedOpenCount": 78,
+  "wafGatedAuthenticCount": 26,
+  "networkWarningCount": 7,
   "deadCount": 1,
   "primaryDeadWithWorkingSecondary": [
     {
@@ -344,7 +344,7 @@
       "caseId": "mobley-v-workday-ndcal-2024",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/66826696/mobley-v-workday-inc/",
-      "status": 202,
+      "status": 200,
       "ok": true,
       "classification": "verified_open"
     },
@@ -424,9 +424,9 @@
       "caseId": "quoine-v-b2c2-sgca-2020",
       "kind": "primary",
       "url": "https://www.elitigation.sg/gd/s/2020_SGCAI_2",
-      "status": 200,
+      "status": 403,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "waf_gated_authentic"
     },
     {
       "caseId": "robodebt-pryce-australia-2021",
@@ -544,9 +544,9 @@
       "caseId": "anpd-meta-ai-brazil-2024",
       "kind": "primary",
       "url": "https://www.gov.br/anpd/pt-br",
-      "status": 200,
+      "status": 0,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "network_warning:TypeError"
     },
     {
       "caseId": "colombia-t323-24-chatgpt-2024",
