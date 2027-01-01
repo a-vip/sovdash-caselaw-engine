@@ -1,9 +1,9 @@
 {
-  "auditedAt": "2026-12-31T12:25:25.731Z",
+  "auditedAt": "2027-01-01T12:54:04.679Z",
   "totalUrlsChecked": 112,
-  "verifiedOpenCount": 78,
+  "verifiedOpenCount": 73,
   "wafGatedAuthenticCount": 26,
-  "networkWarningCount": 7,
+  "networkWarningCount": 6,
   "deadCount": 1,
   "primaryDeadWithWorkingSecondary": [
     {
@@ -288,49 +288,49 @@
       "caseId": "nyt-v-openai-sdny-2023",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/68117049/the-new-york-times-company-v-microsoft-corporation/",
-      "status": 200,
+      "status": 405,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "other"
     },
     {
       "caseId": "andersen-v-stability-ndcal-2023",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/66732129/andersen-v-stability-ai-ltd/",
-      "status": 200,
+      "status": 405,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "other"
     },
     {
       "caseId": "kadrey-v-meta-ndcal-2023",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/67569326/kadrey-v-meta-platforms-inc/",
-      "status": 200,
+      "status": 405,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "other"
     },
     {
       "caseId": "bartz-v-anthropic-ndcal-2024",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/69058235/bartz-v-anthropic-pbc/",
-      "status": 200,
+      "status": 405,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "other"
     },
     {
       "caseId": "thomson-reuters-v-ross-del-2025",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/17148573/thomson-reuters-enterprise-centre-gmbh-v-ross-intelligence-inc/",
-      "status": 200,
+      "status": 405,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "other"
     },
     {
       "caseId": "mata-v-avianca-sdny-2023",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/63107798/mata-v-avianca-inc/",
-      "status": 200,
+      "status": 405,
       "ok": true,
-      "classification": "verified_open"
+      "classification": "other"
     },
     {
       "caseId": "moffatt-v-air-canada-bccrt-2024",
@@ -344,7 +344,7 @@
       "caseId": "mobley-v-workday-ndcal-2024",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/66826696/mobley-v-workday-inc/",
-      "status": 200,
+      "status": 202,
       "ok": true,
       "classification": "verified_open"
     },
@@ -544,9 +544,9 @@
       "caseId": "anpd-meta-ai-brazil-2024",
       "kind": "primary",
       "url": "https://www.gov.br/anpd/pt-br",
-      "status": 0,
+      "status": 200,
       "ok": true,
-      "classification": "network_warning:TypeError"
+      "classification": "verified_open"
     },
     {
       "caseId": "colombia-t323-24-chatgpt-2024",
