@@ -1,7 +1,7 @@
 {
-  "auditedAt": "2027-01-01T12:54:04.679Z",
+  "auditedAt": "2027-01-02T11:33:53.802Z",
   "totalUrlsChecked": 112,
-  "verifiedOpenCount": 73,
+  "verifiedOpenCount": 79,
   "wafGatedAuthenticCount": 26,
   "networkWarningCount": 6,
   "deadCount": 1,
@@ -288,49 +288,49 @@
       "caseId": "nyt-v-openai-sdny-2023",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/68117049/the-new-york-times-company-v-microsoft-corporation/",
-      "status": 405,
+      "status": 200,
       "ok": true,
-      "classification": "other"
+      "classification": "verified_open"
     },
     {
       "caseId": "andersen-v-stability-ndcal-2023",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/66732129/andersen-v-stability-ai-ltd/",
-      "status": 405,
+      "status": 200,
       "ok": true,
-      "classification": "other"
+      "classification": "verified_open"
     },
     {
       "caseId": "kadrey-v-meta-ndcal-2023",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/67569326/kadrey-v-meta-platforms-inc/",
-      "status": 405,
+      "status": 200,
       "ok": true,
-      "classification": "other"
+      "classification": "verified_open"
     },
     {
       "caseId": "bartz-v-anthropic-ndcal-2024",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/69058235/bartz-v-anthropic-pbc/",
-      "status": 405,
+      "status": 200,
       "ok": true,
-      "classification": "other"
+      "classification": "verified_open"
     },
     {
       "caseId": "thomson-reuters-v-ross-del-2025",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/17148573/thomson-reuters-enterprise-centre-gmbh-v-ross-intelligence-inc/",
-      "status": 405,
+      "status": 200,
       "ok": true,
-      "classification": "other"
+      "classification": "verified_open"
     },
     {
       "caseId": "mata-v-avianca-sdny-2023",
       "kind": "primary",
       "url": "https://www.courtlistener.com/docket/63107798/mata-v-avianca-inc/",
-      "status": 405,
+      "status": 200,
       "ok": true,
-      "classification": "other"
+      "classification": "verified_open"
     },
     {
       "caseId": "moffatt-v-air-canada-bccrt-2024",
